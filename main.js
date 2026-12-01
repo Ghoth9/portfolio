@@ -10,9 +10,9 @@ const PROJECTS_BY_ID = Object.fromEntries(PROJECTS.map(p => [p.id, p]));
 
 const WORKBENCH_DATA = {
   web: {
-    title: 'ระบบ ERP ปฏิบัติการองค์กรและระบบรายงานภาคสนาม',
-    text: 'พัฒนา TTS Company Ops Hub v2.0 PRO ที่รวม 16 โมดูลของบริษัทไว้ในที่เดียว (คลัง S/N, บอท LINE คู่, HR คำนวณ OT/สลิปเงินเดือน, ถอดแบบ BOQ) และระบบ Foresee Field Operations v2.0 สำหรับทีมช่างเทคนิค',
-    pills: ['TTS Ops Hub (16 โมดูล)', 'Foresee Field Ops v2.0', 'Dual LINE OA Bots', 'Supabase RLS & Realtime']
+    title: 'ระบบ ERP องค์กร, ภาคสนาม และ WordPress B2B',
+    text: 'พัฒนา TTS Company Ops Hub v2.0 PRO (16 โมดูล), ระบบ Foresee Field Operations v2.0 (LINE LIFF) และดูแลปรับแต่งเว็บไซต์ WooCommerce B2B (toptotalsystem.co.th) กว่า 10,000+ SKUs ด้วย Custom PHP Plugin',
+    pills: ['TTS Ops Hub (16 โมดูล)', 'Foresee Field Ops v2.0', 'WordPress B2B (10,000+ SKUs)', 'Dual LINE OA Bots']
   },
   auto: {
     title: 'ระบบมอนิเตอร์สถานะกล้องดับ & ค่าความหน่วงสัญญาณ (Ping & GIS)',

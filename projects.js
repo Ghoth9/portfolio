@@ -110,6 +110,29 @@ export const PROJECTS = [
     ]
   },
   {
+    id: 'tts-wordpress',
+    featured: true,
+    category: 'web',
+    categoryName: 'WordPress & WooCommerce B2B (10,000+ SKUs)',
+    year: '2026',
+    image: './images/projects/tts-wordpress-catalog.png',
+    gallery: [
+      './images/projects/tts-wordpress-catalog.png',
+      './images/projects/tts-wordpress.png'
+    ],
+    title: 'Top Total System — WordPress & WooCommerce B2B',
+    subtitle: 'ระบบเว็บไซต์องค์กรและแค็ตตาล็อกสินค้า B2B กว่า 10,000+ SKUs (toptotalsystem.co.th)',
+    summary: 'ดูแลและปรับแต่งเว็บไซต์หลักบริษัท toptotalsystem.co.th บริหารฐานข้อมูลสินค้ากว่า 10,000+ SKUs พัฒนา Custom WordPress Plugin (tts-home-showcase) พร้อมระบบ B2B Catalog Mode และ Smart LINE OA Inquiry ทั้งบนมือถือและ QR Code บนคอมพิวเตอร์',
+    tags: ['WordPress / WooCommerce', 'Custom PHP Plugin', '10,000+ SKUs', 'LINE OA Smart Inquiry'],
+    highlights: [
+      'บริหารจัดการและตรวจสอบฐานข้อมูลสินค้า B2B บน WooCommerce กว่า 10,000+ SKUs (Hikvision, Dahua, HiLook, ZKTeco, Link ฯลฯ) นำเข้า/อัปเดตแบบ Bulk CSV, Data Audit & Cleaning และจัดโครงสร้างแบรนด์ (Perfect Brands)',
+      'พัฒนา Custom WordPress Plugin (tts-home-showcase) ด้วย PHP, JavaScript, CSS และ WooCommerce Hooks/Filters โดยแยกออกจากธีมหลัก Astra Theme เพื่อความปลอดภัยเวลาอัปเดต',
+      'สร้างหน้าตั้งค่าหลังบ้าน (WordPress Admin Panel) ให้ทีมงานแก้ไขข้อความประกาศตัววิ่งพร้อม Live Preview, จัดลำดับสินค้าแนะนำ Top 8 และเลือกหมวดหมู่หน้าแรกได้เองโดยไม่ต้องแก้โค้ด',
+      'ปรับระบบร้านค้าเป็น B2B Catalog / Inquiry Mode ซ่อนราคาและตะกร้าผ่าน Hooks โดยข้อมูลราคาเดิมในฐานข้อมูลไม่หาย พร้อม Smart LINE OA Inquiry: มือถือเปิด LINE (@ttssystem) พร้อมชื่อสินค้า+ลิงก์สั้นอัตโนมัติ ส่วน PC แสดง Pop-up QR Code + ปุ่มคัดลอก',
+      'ปรับปรุง UX หน้าร้านด้วยแถบกรองแบรนด์แบบ Accordion, โหลดสินค้า/หมวดหมู่แบบ AJAX, ค้นหาจากชื่อรุ่นและ SKU โดยตรง พร้อมวางแผน Deploy และ Backup/Rollback ZIP ย้อนกลับได้ภายใน 1 นาที'
+    ]
+  },
+  {
     id: 'motion-zeroexter',
     featured: true,
     category: 'motion',
