@@ -13,6 +13,37 @@ let activeDialogAnimation = null;
 const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 const finePointerQuery = window.matchMedia('(hover: hover) and (pointer: fine)');
 const desktopDockQuery = window.matchMedia('(min-width: 641px)');
+const mobileNavQuery = window.matchMedia('(max-width: 860px)');
+
+const IMAGE_DIMENSIONS = {
+  './images/projects/cru-chatbot-console.webp': [1265, 596],
+  './images/projects/cru-chatbot-kb.webp': [1265, 599],
+  './images/projects/cru-chatbot-overview.webp': [1280, 800],
+  './images/projects/doc-studio-60sn.webp': [1280, 800],
+  './images/projects/doc-studio-dark.webp': [1280, 800],
+  './images/projects/doc-studio-export.webp': [1280, 800],
+  './images/projects/edpex-live.webp': [1280, 800],
+  './images/projects/foresee.webp': [1440, 742],
+  './images/projects/tts-wordpress-catalog.webp': [1280, 800],
+  './images/projects/tts-wordpress.webp': [1280, 800],
+  './images/projects/zeroexter-desing.webp': [1440, 900],
+  './images/ttshub_captures/01_dashboard.webp': [1440, 810],
+  './images/ttshub_captures/02_cctv_gis_map.webp': [1440, 810],
+  './images/ttshub_captures/03_admin_console.webp': [1440, 810],
+  './images/ttshub_captures/04_stock_inventory.webp': [1440, 810],
+  './images/ttshub_captures/05_ot_and_payslip.webp': [1440, 810],
+  './images/ttshub_captures/06_repair_jobs.webp': [1440, 810],
+  './images/ttshub_captures/07_contracts_summary.webp': [1440, 810],
+  './images/ttshub_captures/08_quotation_system.webp': [1440, 810],
+  './images/ttshub_captures/09_job_requisition.webp': [1440, 810],
+  './images/ttshub_captures/10_borrow_equipment.webp': [1440, 810],
+  './images/ttshub_captures/11_task_management.webp': [1440, 810],
+  './images/ttshub_captures/12_system_manual.webp': [1440, 810]
+};
+
+function getImageDimensions(src) {
+  return IMAGE_DIMENSIONS[src] || [1280, 800];
+}
 
 function prefersReducedMotion() {
   return reducedMotionQuery.matches;
@@ -26,30 +57,6 @@ function escapeHTML(str) {
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
 }
-
-// Must match initial Tab 0 SSR markup in index.html verbatim so ZERO flash occurs on load
-const WORKBENCH_DATA = {
-  web: {
-    title: 'ระบบองค์กร ERP, Document Engine & B2B',
-    text: 'พัฒนา TTS Company Ops Hub v2.0 PRO (16 โมดูล), Inspection Document Studio (จัดหน้า A4 60 SN/หน้า ส่งออก PPTX/DOCX/PDF), EdPEx PWA (95 KPIs), Foresee Field Ops และ WordPress B2B กว่า 10,000+ SKUs',
-    pills: ['TTS Ops Hub (16 โมดูล)', 'Document Studio (A4 1:1)', 'EdPEx PWA (95 KPIs)', 'WordPress B2B (10,000+ SKUs)']
-  },
-  ai: {
-    title: 'Hybrid NoSQL RAG & LINE AI Assistant',
-    text: 'ออกแบบแชตบอตผู้ช่วยวิชาการ "พี่จันทร" (มรภ.จันทรเกษม) ซิงค์ 44 สาขาวิชาและพิกัด GPS สู่ Cloud Firestore เร็วขึ้น 23.1 เท่า ผสาน Semantic Cache 2 ระดับ ลดเรียก LLM 78.4% (ตอบใน 0.05 วินาที) พร้อม Auto-Failover',
-    pills: ['Next.js 15 & LINE API', 'Firestore (23.1x Faster)', '78.4% Cache Hit (0.05s)', 'Gemini 2.5 + Groq']
-  },
-  auto: {
-    title: 'ระบบมอนิเตอร์สถานะกล้องดับ & แผนที่ดาวเทียม GIS',
-    text: 'ฟังก์ชันไฮไลต์เด่นใน TTS Ops Hub ตรวจสอบสถานะออนไลน์และค่าความหน่วงสัญญาณ (Ping/Latency) อุปกรณ์เครือข่ายและกล้องวงจรปิด 505 จุด ครอบคลุม 14 สภ. อัตโนมัติทุก 2 นาที แจ้งเตือน LINE เมื่อออฟไลน์ครบ 3 รอบ',
-    pills: ['505 Devices Monitored', '14 Police Stations (สภ.)', 'Auto-Ping (1–14ms)', 'Leaflet GIS Satellite Map']
-  },
-  motion: {
-    title: 'งาน 3D และ 2D Motion Graphics (Cinema 4D & After Effects)',
-    text: 'สร้างสรรค์ผลงาน 3D/2D Motion Graphics ในช่อง YouTube: Zeroexter Desing (@zeroexterdesing44) ทั้งงานออกแบบ 3D Intro, Kinetic Typography และแอนิเมชันเข้าจังหวะเสียงดนตรี',
-    pills: ['Zeroexter Desing (3D/2D)', 'Cinema 4D & After Effects', 'Audio-Reactive Motion', 'Intro & Kinetic Typography']
-  }
-};
 
 // ==========================================================================
 // 1. Dynamic Project Counts & Gallery Rendering (All 8 Projects)
@@ -80,6 +87,7 @@ function renderProjectGallery() {
   if (!container) return;
 
   container.innerHTML = PROJECTS.map(p => {
+    const [imgW, imgH] = getImageDimensions(p.image);
     let statusBadge = '';
     if (p.videos && p.videos.length > 0) {
       statusBadge = `<span class="gallery-live-badge is-video">▶ ${p.videos.length} Videos</span>`;
@@ -91,7 +99,7 @@ function renderProjectGallery() {
       <article class="gallery-card" data-category="${escapeHTML(p.category)}" data-project-id="${escapeHTML(p.id)}" tabindex="0" role="button" aria-label="ดูรายละเอียด ${escapeHTML(p.title)}">
         <div class="gallery-thumb">
           ${statusBadge}
-          <img src="${escapeHTML(p.image)}" alt="${escapeHTML(p.title)}" loading="lazy" decoding="async" />
+          <img src="${escapeHTML(p.image)}" alt="${escapeHTML(p.title)}" width="${imgW}" height="${imgH}" loading="lazy" decoding="async" />
           <span class="gallery-year-badge">${escapeHTML(p.year)}</span>
         </div>
         <div class="gallery-body">
@@ -270,23 +278,22 @@ function initGSAPAnimations() {
 }
 
 // ==========================================================================
-// 3. Hero Workbench Switcher (ARIA Tabs + Timer Cleanup + Reduced Motion)
+// 3. Hero Workbench Switcher (Stacked ARIA Panels + IntersectionObserver Pause)
 // ==========================================================================
 function initWorkbench() {
   const tablist = document.querySelector('#heroWorkbench [role="tablist"]');
   const tabs = Array.from(document.querySelectorAll('.wb-tab'));
-  const titleEl = document.getElementById('wbTitle');
-  const textEl = document.getElementById('wbText');
-  const pillsEl = document.getElementById('wbPills');
+  const panels = Array.from(document.querySelectorAll('#wbStage .wb-panel'));
   const stage = document.getElementById('wbStage');
   const card = document.getElementById('heroWorkbench');
 
-  if (!tabs.length || !titleEl || !stage) return;
+  if (!tabs.length || !panels.length || !stage) return;
 
   let currentIdx = 0;
   let autoTimer = null;
   let resumeTimeout = null;
   let isUserInteracting = false;
+  let isInViewport = true;
   const AUTO_INTERVAL = 8000;
   const RESUME_DELAY = 15000;
 
@@ -294,8 +301,6 @@ function initWorkbench() {
     currentIdx = index;
     const tab = tabs[index];
     const key = tab.dataset.tab;
-    const data = WORKBENCH_DATA[key];
-    if (!data) return;
 
     tabs.forEach((t, i) => {
       const active = i === index;
@@ -304,16 +309,30 @@ function initWorkbench() {
       t.setAttribute('tabindex', active ? '0' : '-1');
     });
 
-    stage.setAttribute('aria-labelledby', tab.id);
+    let activePanel = null;
+    panels.forEach(panel => {
+      const isMatch = panel.dataset.panel === key;
+      panel.classList.toggle('is-active', isMatch);
+      panel.style.opacity = '';
+      panel.style.transform = '';
+      if (isMatch) {
+        panel.removeAttribute('aria-hidden');
+        panel.inert = false;
+        panel.setAttribute('tabindex', '0');
+        activePanel = panel;
+      } else {
+        panel.setAttribute('aria-hidden', 'true');
+        panel.inert = true;
+        panel.removeAttribute('tabindex');
+      }
+    });
+
     if (moveFocus) tab.focus();
 
-    titleEl.textContent = data.title;
-    textEl.textContent = data.text;
-    pillsEl.innerHTML = data.pills.map(p => `<span class="pill">${escapeHTML(p)}</span>`).join('');
-
-    if (animateTransition && !prefersReducedMotion()) {
-      animate(stage, { opacity: [0.45, 1], y: [5, 0] }, { type: 'spring', stiffness: 400, damping: 26 });
-      if (pillsEl.children.length > 0) {
+    if (activePanel && animateTransition && !prefersReducedMotion()) {
+      animate(activePanel, { opacity: [0.45, 1], y: [5, 0] }, { type: 'spring', stiffness: 400, damping: 26 });
+      const pillsEl = activePanel.querySelector('.wb-pills');
+      if (pillsEl && pillsEl.children.length > 0) {
         animate(
           pillsEl.children,
           { scale: [0.85, 1], opacity: [0, 1] },
@@ -339,9 +358,9 @@ function initWorkbench() {
 
   function startAutoCycle() {
     stopAutoCycle();
-    if (prefersReducedMotion()) return;
+    if (prefersReducedMotion() || !isInViewport || document.hidden) return;
     autoTimer = setInterval(() => {
-      if (!isUserInteracting && !prefersReducedMotion()) {
+      if (!isUserInteracting && isInViewport && !document.hidden && !prefersReducedMotion()) {
         activateTab((currentIdx + 1) % tabs.length, { animateTransition: true });
       }
     }, AUTO_INTERVAL);
@@ -354,8 +373,11 @@ function initWorkbench() {
     clearResumeTimeout();
     if (!prefersReducedMotion()) {
       resumeTimeout = setTimeout(() => {
+        resumeTimeout = null;
         isUserInteracting = false;
-        startAutoCycle();
+        if (isInViewport && !document.hidden) {
+          startAutoCycle();
+        }
       }, RESUME_DELAY);
     }
   }
@@ -399,13 +421,40 @@ function initWorkbench() {
         isUserInteracting = false;
       }
     });
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        entries => {
+          const entry = entries[0];
+          if (!entry) return;
+          isInViewport = entry.isIntersecting;
+          if (isInViewport) {
+            if (!isUserInteracting && !resumeTimeout) {
+              startAutoCycle();
+            }
+          } else {
+            stopAutoCycle();
+          }
+        },
+        { threshold: 0.1 }
+      );
+      observer.observe(card);
+    }
   }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      stopAutoCycle();
+    } else if (isInViewport && !isUserInteracting && !resumeTimeout) {
+      startAutoCycle();
+    }
+  });
 
   reducedMotionQuery.addEventListener('change', e => {
     if (e.matches) {
       stopAutoCycle();
       clearResumeTimeout();
-    } else {
+    } else if (isInViewport && !document.hidden) {
       startAutoCycle();
     }
   });
@@ -511,6 +560,7 @@ async function closeTopLayer(dialog) {
 
 function initProjectDialog() {
   const dialog = document.getElementById('projectDialog');
+  const dialogInner = dialog ? dialog.querySelector('.dialog-inner') : null;
   const closeBtn = document.getElementById('dialogCloseBtn');
   const catEl = document.getElementById('dialogCat');
   const imgEl = document.getElementById('dialogImage');
@@ -559,8 +609,11 @@ function initProjectDialog() {
       gsap.fromTo(imgEl, { opacity: 0.35 }, { opacity: 1, duration: 0.22, ease: 'power2.out' });
     }
 
+    const [imgW, imgH] = getImageDimensions(src);
     imgEl.src = src;
     imgEl.alt = caption;
+    imgEl.width = imgW;
+    imgEl.height = imgH;
     imgEl.hidden = false;
 
     const countLabel = `${currentIndex + 1} / ${total}`;
@@ -603,9 +656,12 @@ function initProjectDialog() {
     const total = currentGallery.length;
     const src = currentGallery[currentIndex];
     const caption = currentCaptions[currentIndex] || (currentProject ? currentProject.title : '');
+    const [imgW, imgH] = getImageDimensions(src);
 
     lightboxImg.src = src;
     lightboxImg.alt = caption;
+    lightboxImg.width = imgW;
+    lightboxImg.height = imgH;
     if (lightboxCounter) lightboxCounter.textContent = `${currentIndex + 1} / ${total}`;
     if (lightboxCaption) lightboxCaption.textContent = caption;
     if (lightboxPrevBtn) lightboxPrevBtn.hidden = total <= 1;
@@ -616,10 +672,12 @@ function initProjectDialog() {
     if (!lightbox || !currentGallery.length) return;
     syncLightbox();
     lightbox.hidden = false;
+    if (dialogInner) dialogInner.inert = true;
     if (lightboxCloseBtn) lightboxCloseBtn.focus();
   }
 
   function closeLightbox({ restoreFocus = true } = {}) {
+    if (dialogInner) dialogInner.inert = false;
     if (!lightbox || lightbox.hidden) return;
     lightbox.hidden = true;
     if (restoreFocus && zoomBtn) {
@@ -636,8 +694,8 @@ function initProjectDialog() {
     closeLightbox({ restoreFocus: false });
     document.body.classList.remove('dialog-open');
 
-    const dialogInner = dialog.querySelector('.dialog-inner');
     if (dialogInner) {
+      dialogInner.inert = false;
       dialogInner.style.opacity = '';
       dialogInner.style.transform = '';
     }
@@ -660,8 +718,8 @@ function initProjectDialog() {
       activeDialogAnimation.stop();
       activeDialogAnimation = null;
     }
-    const dialogInner = dialog.querySelector('.dialog-inner');
     if (dialogInner) {
+      dialogInner.inert = false;
       dialogInner.style.opacity = '';
       dialogInner.style.transform = '';
     }
@@ -681,11 +739,14 @@ function initProjectDialog() {
     // Render scrollable thumbnail filmstrip (only when 2+ images)
     if (thumbsEl) {
       if (currentGallery.length > 1) {
-        thumbsEl.innerHTML = currentGallery.map((src, idx) => `
+        thumbsEl.innerHTML = currentGallery.map((src, idx) => {
+          const [thumbW, thumbH] = getImageDimensions(src);
+          return `
           <button type="button" class="dialog-thumb-btn ${idx === 0 ? 'active' : ''}" data-slide-index="${idx}" aria-label="ดูภาพที่ ${idx + 1} จาก ${currentGallery.length}" aria-current="${idx === 0 ? 'true' : 'false'}">
-            <img src="${escapeHTML(src)}" alt="${escapeHTML(currentCaptions[idx] || `${data.title} view ${idx + 1}`)}" loading="lazy" decoding="async" />
+            <img src="${escapeHTML(src)}" alt="${escapeHTML(currentCaptions[idx] || `${data.title} view ${idx + 1}`)}" width="${thumbW}" height="${thumbH}" loading="lazy" decoding="async" />
           </button>
-        `).join('');
+        `;
+        }).join('');
 
         thumbsEl.querySelectorAll('.dialog-thumb-btn').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -794,7 +855,7 @@ function initProjectDialog() {
               <div class="video-card" data-video-index="${i}">
                 <div class="video-player-wrap">
                   <button type="button" class="video-poster-btn" data-embed-url="${escapeHTML(v.embedUrl)}" data-title="${escapeHTML(v.title)}" aria-label="เล่นวิดีโอ ${escapeHTML(v.title)}">
-                    <img src="${escapeHTML(v.thumbnail)}" alt="${escapeHTML(v.title)}" class="video-thumb-img" loading="lazy" decoding="async" />
+                    <img src="${escapeHTML(v.thumbnail)}" alt="${escapeHTML(v.title)}" class="video-thumb-img" width="320" height="180" loading="lazy" decoding="async" />
                     <span class="video-play-overlay" aria-hidden="true">
                       <span class="video-play-button">
                         <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -1000,6 +1061,12 @@ function initNavigationAndDock() {
       if (e.key === 'Escape' && navLinks.classList.contains('open')) {
         setMobileMenu(false);
         navToggle.focus();
+      }
+    });
+
+    mobileNavQuery.addEventListener('change', e => {
+      if (!e.matches && navLinks.classList.contains('open')) {
+        setMobileMenu(false);
       }
     });
   }

@@ -30,7 +30,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=optional" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
 
   <!-- Structured Data (JSON-LD Person Schema) -->
@@ -153,24 +153,65 @@
             </div>
           </div>
 
-          <!-- Interactive Workbench Summary (SSR Tab 0 matches WORKBENCH_DATA.web verbatim) -->
+          <!-- Interactive Workbench Summary (CSS Grid stacked panels for zero height shift & 0 CLS) -->
           <aside class="workbench-card" id="heroWorkbench" aria-label="สรุปขอบเขตความเชี่ยวชาญ 4 ด้าน">
             <div class="workbench-nav" role="tablist" aria-label="เลือกดูขอบเขตงาน">
-              <button type="button" class="wb-tab active" id="wb-tab-web" data-tab="web" role="tab" aria-selected="true" aria-controls="wbStage" tabindex="0">ระบบองค์กร &amp; เอกสาร</button>
-              <button type="button" class="wb-tab" id="wb-tab-ai" data-tab="ai" role="tab" aria-selected="false" aria-controls="wbStage" tabindex="-1">Hybrid RAG &amp; AI Bot</button>
-              <button type="button" class="wb-tab" id="wb-tab-auto" data-tab="auto" role="tab" aria-selected="false" aria-controls="wbStage" tabindex="-1">Ping กล้อง &amp; GIS</button>
-              <button type="button" class="wb-tab" id="wb-tab-motion" data-tab="motion" role="tab" aria-selected="false" aria-controls="wbStage" tabindex="-1">3D/2D Motion</button>
+              <button type="button" class="wb-tab active" id="wb-tab-web" data-tab="web" role="tab" aria-selected="true" aria-controls="wb-panel-web" tabindex="0">ระบบองค์กร &amp; เอกสาร</button>
+              <button type="button" class="wb-tab" id="wb-tab-ai" data-tab="ai" role="tab" aria-selected="false" aria-controls="wb-panel-ai" tabindex="-1">Hybrid RAG &amp; AI Bot</button>
+              <button type="button" class="wb-tab" id="wb-tab-auto" data-tab="auto" role="tab" aria-selected="false" aria-controls="wb-panel-auto" tabindex="-1">Ping กล้อง &amp; GIS</button>
+              <button type="button" class="wb-tab" id="wb-tab-motion" data-tab="motion" role="tab" aria-selected="false" aria-controls="wb-panel-motion" tabindex="-1">3D/2D Motion</button>
             </div>
-            <div class="workbench-stage" id="wbStage" role="tabpanel" aria-labelledby="wb-tab-web" tabindex="0">
-              <div>
-                <h2 class="wb-title" id="wbTitle">ระบบองค์กร ERP, Document Engine &amp; B2B</h2>
-                <p class="wb-text" id="wbText">พัฒนา TTS Company Ops Hub v2.0 PRO (16 โมดูล), Inspection Document Studio (จัดหน้า A4 60 SN/หน้า ส่งออก PPTX/DOCX/PDF), EdPEx PWA (95 KPIs), Foresee Field Ops และ WordPress B2B กว่า 10,000+ SKUs</p>
+            <div class="workbench-stage" id="wbStage">
+              <div class="wb-panel is-active" id="wb-panel-web" data-panel="web" role="tabpanel" aria-labelledby="wb-tab-web" tabindex="0">
+                <div>
+                  <h2 class="wb-title">ระบบองค์กร ERP, Document Engine &amp; B2B</h2>
+                  <p class="wb-text">พัฒนา TTS Company Ops Hub v2.0 PRO (16 โมดูล), Inspection Document Studio (จัดหน้า A4 60 SN/หน้า ส่งออก PPTX/DOCX/PDF), EdPEx PWA (95 KPIs), Foresee Field Ops และ WordPress B2B กว่า 10,000+ SKUs</p>
+                </div>
+                <div class="wb-pills">
+                  <span class="pill">TTS Ops Hub (16 โมดูล)</span>
+                  <span class="pill">Document Studio (A4 1:1)</span>
+                  <span class="pill">EdPEx PWA (95 KPIs)</span>
+                  <span class="pill">WordPress B2B (10,000+ SKUs)</span>
+                </div>
               </div>
-              <div class="wb-pills" id="wbPills">
-                <span class="pill">TTS Ops Hub (16 โมดูล)</span>
-                <span class="pill">Document Studio (A4 1:1)</span>
-                <span class="pill">EdPEx PWA (95 KPIs)</span>
-                <span class="pill">WordPress B2B (10,000+ SKUs)</span>
+
+              <div class="wb-panel" id="wb-panel-ai" data-panel="ai" role="tabpanel" aria-labelledby="wb-tab-ai" aria-hidden="true" inert>
+                <div>
+                  <h2 class="wb-title">Hybrid NoSQL RAG &amp; LINE AI Assistant</h2>
+                  <p class="wb-text">ออกแบบแชตบอตผู้ช่วยวิชาการ "พี่จันทร" (มรภ.จันทรเกษม) ซิงค์ 44 สาขาวิชาและพิกัด GPS สู่ Cloud Firestore เร็วขึ้น 23.1 เท่า ผสาน Semantic Cache 2 ระดับ ลดเรียก LLM 78.4% (ตอบใน 0.05 วินาที) พร้อม Auto-Failover</p>
+                </div>
+                <div class="wb-pills">
+                  <span class="pill">Next.js 15 &amp; LINE API</span>
+                  <span class="pill">Firestore (23.1x Faster)</span>
+                  <span class="pill">78.4% Cache Hit (0.05s)</span>
+                  <span class="pill">Gemini 2.5 + Groq</span>
+                </div>
+              </div>
+
+              <div class="wb-panel" id="wb-panel-auto" data-panel="auto" role="tabpanel" aria-labelledby="wb-tab-auto" aria-hidden="true" inert>
+                <div>
+                  <h2 class="wb-title">ระบบมอนิเตอร์สถานะกล้องดับ &amp; แผนที่ดาวเทียม GIS</h2>
+                  <p class="wb-text">ฟังก์ชันไฮไลต์เด่นใน TTS Ops Hub ตรวจสอบสถานะออนไลน์และค่าความหน่วงสัญญาณ (Ping/Latency) อุปกรณ์เครือข่ายและกล้องวงจรปิด 505 จุด ครอบคลุม 14 สภ. อัตโนมัติทุก 2 นาที แจ้งเตือน LINE เมื่อออฟไลน์ครบ 3 รอบ</p>
+                </div>
+                <div class="wb-pills">
+                  <span class="pill">505 Devices Monitored</span>
+                  <span class="pill">14 Police Stations (สภ.)</span>
+                  <span class="pill">Auto-Ping (1–14ms)</span>
+                  <span class="pill">Leaflet GIS Satellite Map</span>
+                </div>
+              </div>
+
+              <div class="wb-panel" id="wb-panel-motion" data-panel="motion" role="tabpanel" aria-labelledby="wb-tab-motion" aria-hidden="true" inert>
+                <div>
+                  <h2 class="wb-title">งาน 3D และ 2D Motion Graphics (Cinema 4D &amp; After Effects)</h2>
+                  <p class="wb-text">สร้างสรรค์ผลงาน 3D/2D Motion Graphics ในช่อง YouTube: Zeroexter Desing (@zeroexterdesing44) ทั้งงานออกแบบ 3D Intro, Kinetic Typography และแอนิเมชันเข้าจังหวะเสียงดนตรี</p>
+                </div>
+                <div class="wb-pills">
+                  <span class="pill">Zeroexter Desing (3D/2D)</span>
+                  <span class="pill">Cinema 4D &amp; After Effects</span>
+                  <span class="pill">Audio-Reactive Motion</span>
+                  <span class="pill">Intro &amp; Kinetic Typography</span>
+                </div>
               </div>
             </div>
           </aside>
@@ -216,7 +257,7 @@
             <div class="flagship-media">
               <div class="media-frame">
                 <span class="media-status-badge">12 Screens</span>
-                <img src="./images/ttshub_captures/11_task_management.webp" alt="TTS Company Ops Hub v2.0 PRO — หน้าบริหารงานและภารกิจทีมช่าง" loading="lazy" decoding="async" />
+                <img src="./images/ttshub_captures/11_task_management.webp" alt="TTS Company Ops Hub v2.0 PRO — หน้าบริหารงานและภารกิจทีมช่าง" width="1440" height="810" loading="lazy" decoding="async" />
               </div>
             </div>
           </article>
@@ -245,7 +286,7 @@
             <div class="flagship-media">
               <div class="media-frame">
                 <span class="media-status-badge is-live"><span class="live-dot" aria-hidden="true"></span>Live Demo</span>
-                <img src="./images/projects/doc-studio-60sn.webp" alt="Inspection & Serial Number Document Studio — Auto-Layout ตาราง 60 Serial Numbers บนกระดาษ A4" loading="lazy" decoding="async" />
+                <img src="./images/projects/doc-studio-60sn.webp" alt="Inspection & Serial Number Document Studio — Auto-Layout ตาราง 60 Serial Numbers บนกระดาษ A4" width="1280" height="800" loading="lazy" decoding="async" />
               </div>
             </div>
           </article>
@@ -274,7 +315,7 @@
             <div class="flagship-media">
               <div class="media-frame">
                 <span class="media-status-badge">Hybrid RAG</span>
-                <img src="./images/projects/cru-chatbot-console.webp" alt="CRU Academic AI Chatbot — P'Chandra Console แดชบอร์ดติดตามสถิติคำถามและ RAG" loading="lazy" decoding="async" />
+                <img src="./images/projects/cru-chatbot-console.webp" alt="CRU Academic AI Chatbot — P'Chandra Console แดชบอร์ดติดตามสถิติคำถามและ RAG" width="1265" height="596" loading="lazy" decoding="async" />
               </div>
             </div>
           </article>
@@ -303,7 +344,7 @@
             <div class="flagship-media">
               <div class="media-frame">
                 <span class="media-status-badge is-live"><span class="live-dot" aria-hidden="true"></span>Live Site</span>
-                <img src="./images/projects/tts-wordpress-catalog.webp" alt="Top Total System — หน้าแค็ตตาล็อกสินค้า B2B กว่า 10,000+ SKUs บน toptotalsystem.co.th" loading="lazy" decoding="async" />
+                <img src="./images/projects/tts-wordpress-catalog.webp" alt="Top Total System — หน้าแค็ตตาล็อกสินค้า B2B กว่า 10,000+ SKUs บน toptotalsystem.co.th" width="1280" height="800" loading="lazy" decoding="async" />
               </div>
             </div>
           </article>
@@ -551,7 +592,7 @@
 
       <div class="dialog-media-stage">
         <div class="dialog-media-wrap">
-          <img id="dialogImage" alt="ภาพตัวอย่างโปรเจกต์" hidden />
+          <img id="dialogImage" alt="ภาพตัวอย่างโปรเจกต์" width="1280" height="800" hidden />
           <button type="button" class="dialog-nav-btn dialog-prev-btn" id="dialogPrevBtn" aria-label="รูปภาพก่อนหน้า" hidden>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
           </button>
@@ -604,7 +645,7 @@
         <button type="button" class="dialog-nav-btn lightbox-nav-prev" id="lightboxPrevBtn" aria-label="รูปภาพก่อนหน้า" hidden>
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
         </button>
-        <img id="lightboxImage" alt="ภาพขยายขนาดเต็ม" />
+        <img id="lightboxImage" alt="ภาพขยายขนาดเต็ม" width="1280" height="800" />
         <button type="button" class="dialog-nav-btn lightbox-nav-next" id="lightboxNextBtn" aria-label="รูปภาพถัดไป" hidden>
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
         </button>
