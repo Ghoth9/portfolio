@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NS — Nonpawit Sensad">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14171F" />
+      <stop offset="100%" stop-color="#0B0C0E" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7847" />
+      <stop offset="100%" stop-color="#E85D2A" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#262B38" stroke-width="2" />
+  <rect x="13" y="10" width="20" height="3.5" rx="1.75" fill="url(#accent)" />
+  <circle cx="50" cy="11.75" r="2.25" fill="#E85D2A" opacity="0.85" />
+  <path d="M 14.5 48.5 V 22.5 L 29.5 48.5 V 22.5" fill="none" stroke="#F3F4F6" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 50.2 26.8 C 49.8 23.6 47.0 21.8 43.2 21.8 C 39.2 21.8 36.8 23.9 36.8 27.1 C 36.8 30.6 39.5 32.1 44.0 33.4 C 48.7 34.8 51.2 36.8 51.2 41.1 C 51.2 45.6 47.7 48.7 42.9 48.7 C 38.6 48.7 36.0 46.6 35.6 43.4" fill="none" stroke="#F3F4F6" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
