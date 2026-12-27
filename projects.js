@@ -58,7 +58,48 @@ export const PROJECTS = [
       'บริหารคลังสินค้าคุมเลข Serial Number (S/N) รายชิ้น, เบิกจ่ายหน้างาน, สลับอุปกรณ์เสียหน้างาน (Swap S/N), ระบบยืม-คืนเครื่องมือ และติดตามงานส่งเคลมศูนย์ (RMA)',
       'ระบบ HR ซิงค์เวลาสแกนนิ้ว, ยื่นและอนุมัติใบลาออนไลน์, คำนวณ OT อัตโนมัติ (1.5x / 2x / 3x) ด้วยสายอนุมัติ 2 ขั้นตอน และออกสลิปเงินเดือนล็อคสิทธิ์ด้วย Supabase RLS',
       'ระบบการเงินและโครงการครบวงจร: บัญชีเงินสดย่อย (Petty Cash), ออกใบเสนอราคาพร้อมคำนวณกำไรขั้นต้น (Margin %), และบันทึกสัญญาจ้างพร้อมแจ้งเตือนรอบตรวจเช็ค PM'
-    ]
+    ],
+    en: {
+      categoryName: 'Enterprise ERP & Operations Hub (16 Modules)',
+      title: 'TTS Company Ops Hub v2.0 PRO',
+      subtitle: '16-Module Enterprise Operations Platform (Top Total System Co., Ltd.)',
+      summary: 'A full-scale internal operations suite spanning 16 modules — from field service dispatching, GIS CCTV Ping telemetry, S/N inventory, and maintenance contracts to biometric HR, 2-step OT calculation, and private payslip delivery via dual LINE bots (retained under an ongoing monthly maintenance contract).',
+      galleryCaptions: [
+        'Field Team Dispatch & Operations Console (Task Management)',
+        'Executive Operations Dashboard & Repair KPIs',
+        '505-Node CCTV Ping Monitor & Leaflet GIS Map across 14 Stations',
+        'Admin Console, Role Access Control & Live Notice Ticker',
+        'Per-Unit Serial Number (S/N) Inventory & Field Equipment Swap',
+        'Biometric HR Sync, 2-Step OT Approval & RLS-Secured Payslips',
+        'Repair Intake & Work-Order Status Tracking (Repair Jobs)',
+        'Service Contracts Ledger & Preventive Maintenance (PM) Alerts',
+        'Quotation Generator with Real-Time Gross Margin Calculator',
+        'Job Requisition & Vendor RMA Warranty Tracking',
+        'Technician Tool Lending Ledger & Accountability Audit',
+        'Interactive In-App System Manual & Standard Operating Procedures'
+      ],
+      pingHighlight: {
+        title: 'Key Telemetry Module: CCTV Uptime & Ping Latency Monitor',
+        deviceCount: '505 Devices (NVRs, Network Switches & IP Cameras)',
+        coverage: '14 Police Stations in Phra Nakhon Si Ayutthaya',
+        interval: 'Automated Ping sweep every 2 minutes',
+        alertRule: 'Triggers web dashboard & LINE alerts automatically after 3 consecutive offline checks (5 minutes)',
+        stats: [
+          { count: '505 Nodes', label: 'Network Devices & IP Cameras', statusClass: 'status-blue' },
+          { count: '14 Stations', label: 'Ayutthaya Province Coverage', statusClass: 'status-green' },
+          { count: 'Every 2 Min', label: 'Automated Ping Interval', statusClass: 'status-amber' },
+          { count: '1–14 ms', label: 'Healthy Latency Baseline', statusClass: 'status-green' }
+        ],
+        pingImage: './images/ttshub_captures/02_cctv_gis_map.webp'
+      },
+      highlights: [
+        'Unified 16-module architecture including an Admin Console with Live Notice Ticker, global Ctrl+K quick search, and BOQ project cost-estimation tooling.',
+        'Dual LINE OA notification architecture (TTS Notice 1 for repair tickets & private 1-on-1 payslips; TTS Notice 2 for field-technician group dispatch) with 30-second self-service LINE User ID binding.',
+        'Per-unit Serial Number (S/N) warehouse control covering field requisitions, faulty unit Swap S/N workflows, tool lending logs, and vendor RMA tracking.',
+        'End-to-end HR & payroll pipeline: fingerprint attendance sync, online leave approvals, automatic OT calculation (1.5x / 2x / 3x) with 2-step approval chains, and Supabase RLS-locked digital payslips.',
+        'Finance & project governance: Petty Cash ledger, quotation builder with automatic gross margin (%) calculation, and service contract tracking with PM due-date alerts.'
+      ]
+    }
   },
   {
     id: 'doc-studio',
@@ -89,7 +130,26 @@ export const PROJECTS = [
       'สถาปัตยกรรม Guest-First (IndexedDB) ใช้งานได้ทันทีโดยไม่ต้องสมัครสมาชิก + ซิงค์ Cloud ฟรี 100% บน Firebase Spark (Auth + Firestore media subcollections)',
       'Security Hardening: user-scoped firestore.rules, ตรวจ Magic Bytes รูปภาพ (ปฏิเสธ SVG/สคริปต์), Zod strict validation และ CSP/HSTS headers บน Vercel',
       'Dual Theme (Light/Dark), GSAP Flip Animation + Page Minimap และผ่านการทดสอบอัตโนมัติด้วย Playwright E2E ทั้ง Desktop และมือถือ 360px'
-    ]
+    ],
+    en: {
+      categoryName: 'A4 Auto-Layout Engine & Client-Side Export',
+      liveLabel: 'Live Demo',
+      title: 'Inspection & Serial Number Document Studio',
+      subtitle: 'Centimeter-Accurate A4 Inspection & Serial Number Auto-Layout Engine (1:1 Export)',
+      summary: 'Built a centimeter-accurate A4 Auto-Layout Engine packing up to 60 Serial Numbers per page alongside non-overlapping site photos, exporting 1:1 PowerPoint (.pptx), Word (.docx), and Vector PDF purely client-side with a Guest-First IndexedDB + zero-cost Firebase Spark cloud sync architecture.',
+      galleryCaptions: [
+        'Auto-Layout Engine packing up to 60 Serial Numbers per A4 page automatically',
+        'Dark-mode workspace with live A4 print preview and interactive Page Minimap',
+        '1:1 Client-Side Export supporting PowerPoint (.pptx), Word (.docx) & Vector PDF'
+      ],
+      highlights: [
+        'Centimeter-exact A4 Auto-Layout Engine (21.0 × 29.7 cm, 10–26pt typography) automatically paginating up to 60 Serial Numbers/page with collision-free site photo placement.',
+        'Pure client-side 1:1 export across 3 formats: PowerPoint (.pptx via PptxGenJS), Word (.docx via docx), and Vector PDF with custom page ranges and TH SarabunPSK 16pt support.',
+        'Guest-First architecture (IndexedDB) works offline with zero signup, seamlessly upgrading to 100% free Firebase Spark Cloud Sync (Auth + Firestore media subcollections).',
+        'Security hardening: user-scoped firestore.rules, binary Magic Bytes image validation (rejecting SVG/script payloads), strict Zod schemas, and CSP/HSTS headers on Vercel.',
+        'Light/Dark dual theme, GSAP Flip animations, interactive Page Minimap, and full Playwright E2E regression tests covering desktop and 360px mobile viewports.'
+      ]
+    }
   },
   {
     id: 'cru-ai-chatbot',
@@ -117,7 +177,24 @@ export const PROJECTS = [
       'Semantic Cache 2 ระดับร่วมกับ PyThaiNLP ลดการเรียก LLM API ลง 78.4% และตอบคำถามยอดนิยมได้ภายใน 0.05 วินาที',
       'ระบบ Multi-Model Auto-Failover สลับระหว่าง Gemini 2.5 Flash และ Groq (LLaMA 3.1) อัตโนมัติ รองรับบริการนักศึกษาตลอด 24 ชม.',
       "พัฒนา P'Chandra Console (Admin & RAG Dashboard) สำหรับจัดการคลังความรู้ พิกัดสถานที่ บรอดแคสต์ประกาศ Human-in-the-Loop และประเมิน UAT 100 ข้อด้วย Automated LLM Judge"
-    ]
+    ],
+    en: {
+      categoryName: 'Hybrid NoSQL RAG & LINE AI Assistant',
+      title: 'CRU Academic AI Chatbot (Hybrid RAG)',
+      subtitle: 'Academic AI Assistant "P\'Chandra" on LINE OA powered by Hybrid NoSQL RAG (CRU)',
+      summary: 'Engineered a Hybrid NoSQL RAG pipeline syncing 44 academic majors and campus GPS coordinates from Google Sheets to Cloud Firestore (23.1× faster lookup), combined with a 2-tier Semantic Cache reducing LLM calls by 78.4% (0.05s response) and 24/7 multi-model auto-failover.',
+      galleryCaptions: [
+        "P'Chandra Console — Real-time query analytics and RAG latency dashboard",
+        'RAG Knowledge Base manager covering 44 academic majors and campus GPS pins',
+        'Architecture of "P\'Chandra" LINE OA academic assistant with 2-Tier Semantic Cache'
+      ],
+      highlights: [
+        'Designed a Hybrid NoSQL RAG pipeline syncing Google Sheets knowledge bases into Cloud Firestore — achieving 23.1× faster retrieval across 44 majors and campus GPS buildings.',
+        '2-tier Semantic Cache powered by PyThaiNLP cuts outbound LLM API calls by 78.4% and answers frequent student queries in 0.05 seconds.',
+        'Multi-model auto-failover switches seamlessly between Gemini 2.5 Flash and Groq (LLaMA 3.1) to guarantee 24/7 student support resilience.',
+        "Built P'Chandra Console (Admin & RAG Dashboard) for knowledge-base curation, GPS pin management, human-in-the-loop broadcasts, and 100-question UAT evaluation via Automated LLM Judge."
+      ]
+    }
   },
   {
     id: 'edpex-kpi-pwa',
@@ -144,7 +221,23 @@ export const PROJECTS = [
       'ระบบสิทธิ์ 3 ระดับ (RBAC) ผ่าน Google Workspace OAuth (@chandra.ac.th) แยกพอร์ทัล Executive, Staff และ Admin Command Center (พร้อม View-As Simulator)',
       'ซิงค์ข้อมูล 2 ทางแบบเรียลไทม์กับ Google Apps Script / Google Sheets, อัปโหลดเอกสารหลักฐานเข้า Google Drive และระบบแจ้งเตือนอีเมลอัตโนมัติ',
       'ส่งออกรายงานสรุปผลการดำเนินงาน A4 PDF พร้อมหัวเอกสารทางการ และ Excel (.xlsx) สำหรับคณะกรรมการตรวจประเมิน'
-    ]
+    ],
+    en: {
+      categoryName: 'Serverless PWA & Academic QA Dashboard (95 KPIs)',
+      liveLabel: 'Live Portal',
+      title: 'EdPEx Category 7 KPI Assessment System',
+      subtitle: 'Academic Quality Assurance PWA Tracking 95 EdPEx Category 7 KPIs (Faculty of Education, CRU)',
+      summary: 'Built a serverless PWA dashboard tracking 95 EdPEx Category 7 KPIs (2024–2028) for the Faculty of Education at Chandrakasem Rajabhat University, featuring real-time 2-way Google Apps Script / Sheets sync, 3-tier OAuth RBAC, and official A4 PDF/Excel reporting.',
+      galleryCaptions: [
+        'EdPEx Category 7 KPI Portal (95 KPIs) secured with Google Workspace OAuth RBAC'
+      ],
+      highlights: [
+        'Tracks all 5 EdPEx Category 7 sub-dimensions (7.1 Student Learning, 7.2 Customers, 7.3 Workforce, 7.4 Leadership, 7.5 Financial/Strategy) across 95 KPIs with 5-year roadmap charts (2024–2028).',
+        '3-tier Role-Based Access Control (RBAC) via Google Workspace OAuth (@chandra.ac.th) separating Executive, Staff, and Admin Command Center portals (with View-As role simulator).',
+        'Real-time 2-way synchronization with Google Apps Script & Google Sheets, direct Google Drive evidence uploads, and automated email reminders.',
+        'One-click export to official letterhead A4 PDF executive summaries and structured Excel (.xlsx) workbooks for accreditation committees.'
+      ]
+    }
   },
   {
     id: 'tts-cctv-ping',
@@ -183,7 +276,37 @@ export const PROJECTS = [
       'ระบบแจ้งเตือนความเสถียร: แจ้งเตือนหน้าเว็บและ LINE อัตโนมัติเมื่อกล้องหรือตู้ควบคุมขาดการติดต่อต่อเนื่องครบ 3 รอบตรวจ (5 นาที) เพื่อให้ช่างเข้าตรวจสอบได้ทันที',
       'เชื่อมโยงพิกัดแผนที่ดาวเทียม GIS: ปักหมุดตำแหน่งกล้องและตู้คอนโทรลตามพิกัดจริง พร้อมแสดงสถานะอุปกรณ์แบบสีบนแผนที่และคลิกดูข้อมูลอุปกรณ์ได้ทันที',
       'รองรับการค้นหาและกรองข้อมูลตาม สภ., ชื่อจุดติดตั้ง, หมายเลขตู้, เลข IP Address และเลข Serial Number (S/N) ของอุปกรณ์'
-    ]
+    ],
+    en: {
+      categoryName: 'Network Telemetry & GIS Monitoring',
+      title: 'CCTV Uptime & Ping Latency Telemetry Monitor',
+      subtitle: 'Flagship Telemetry Module in TTS Ops Hub — Monitoring 505 Network & Camera Nodes across 14 Stations',
+      summary: 'Automated uptime and Ping/Latency monitoring for 505 IP cameras, NVRs, and switches every 2 minutes across 14 police stations, with threshold-based LINE/web alerts and interactive Leaflet GIS satellite mapping.',
+      galleryCaptions: [
+        'Leaflet GIS Satellite Map & Real-Time Ping/Latency Telemetry for 505 Network Nodes across 14 Stations'
+      ],
+      pingHighlight: {
+        title: 'Production Scope of CCTV & Network Ping Telemetry (TTS Ops Hub)',
+        deviceCount: '505 Devices (NVRs, Network Switches & IP Cameras)',
+        coverage: '14 Police Stations in Phra Nakhon Si Ayutthaya',
+        interval: 'Automated Ping sweep every 2 minutes',
+        alertRule: 'Triggers web dashboard & LINE alerts automatically after 3 consecutive offline checks (5 minutes)',
+        stats: [
+          { count: '505 Nodes', label: 'Network Devices & IP Cameras', statusClass: 'status-blue' },
+          { count: '14 Stations', label: 'Ayutthaya Province Coverage', statusClass: 'status-green' },
+          { count: 'Every 2 Min', label: 'Automated Ping Interval', statusClass: 'status-amber' },
+          { count: '1–14 ms', label: 'Healthy Latency Baseline', statusClass: 'status-green' }
+        ],
+        pingImage: './images/ttshub_captures/02_cctv_gis_map.webp'
+      },
+      highlights: [
+        'Continuously polls 505 devices (separated into NVR/Switch cabinets and IP cameras) across 14 police stations every 2 minutes.',
+        'Granular real-time health classification: Healthy Online (1–14ms), High Latency (≥15ms), Offline, and Pending Inspection.',
+        'Anti-flap alert reliability: fires web and LINE notifications only after 3 consecutive failed checks (5 minutes), preventing false-positive alert fatigue.',
+        'Interactive Leaflet GIS satellite map plots exact GPS coordinates of every pole and cabinet with color-coded live status markers and one-click device drill-down.',
+        'Instant multi-attribute search and filtering by police station, site name, cabinet ID, IP address, and hardware Serial Number (S/N).'
+      ]
+    }
   },
   {
     id: 'foresee-checkin',
@@ -211,7 +334,24 @@ export const PROJECTS = [
       'ระบบบีบอัดรูปถ่ายหน้างานด้วย HTML5 Canvas ฝั่ง Client ลดขนาดไฟล์ภาพลงกว่า 80% ก่อนอัปโหลด ช่วยประหยัดแบนด์วิธและส่งงานได้แม้สัญญาณมือถือต่ำ',
       'หน้าต่าง Interactive Lightbox รองรับการซูมดูรูปงานติดตั้งได้สูงสุด 2.2 เท่า พร้อมแอนิเมชันเปิดปิดที่นุ่มนวล',
       'เชื่อมต่อฐานข้อมูล Supabase PostgreSQL 15 อัปเดตสถานะงานบนแดชบอร์ดศูนย์บัญชาการแบบ Real-time 0-Latency ผ่าน WebSockets พร้อมสถาปัตยกรรม Dual-Write Sync กับ Google Apps Script'
-    ]
+    ],
+    en: {
+      categoryName: 'Field Operations & Real-Time Sync',
+      liveLabel: 'Live Demo',
+      title: 'Foresee Field Operations & Task Management v2.0',
+      subtitle: 'Real-Time Field Technician Reporting & Dispatch Platform (Foresee Technology)',
+      summary: 'A mobile-first field maintenance reporting platform running inside LINE LIFF v2 — dispatching dynamic Flex Message summary cards to team chats while syncing live job updates to executive dashboards over Supabase Realtime.',
+      galleryCaptions: [
+        'Foresee Field Operations v2.0 command dashboard with live Supabase Realtime sync'
+      ],
+      highlights: [
+        'Modular ES6+, Vite, and Tailwind CSS architecture tailored for fast mobile ergonomics inside LINE LIFF v2.',
+        'Automated field reporting via Dynamic LINE Flex Messages, posting structured job status, client info, and site photos straight to team chat on submit.',
+        'Client-side HTML5 Canvas image compression shrinks photo payloads by over 80% prior to upload for reliable submission over weak cellular networks.',
+        'Interactive image lightbox with up to 2.2× zoom inspection and smooth open/close transitions.',
+        'Backed by Supabase PostgreSQL 15 WebSockets for zero-latency command-center updates alongside Dual-Write Sync to Google Apps Script.'
+      ]
+    }
   },
   {
     id: 'tts-wordpress',
@@ -240,7 +380,25 @@ export const PROJECTS = [
       'สร้างหน้าตั้งค่าหลังบ้าน (WordPress Admin Panel) ให้ทีมงานแก้ไขข้อความประกาศตัววิ่งพร้อม Live Preview, จัดลำดับสินค้าแนะนำ Top 8 และเลือกหมวดหมู่หน้าแรกได้เองโดยไม่ต้องแก้โค้ด',
       'ปรับระบบร้านค้าเป็น B2B Catalog / Inquiry Mode ซ่อนราคาและตะกร้าผ่าน Hooks โดยข้อมูลราคาเดิมในฐานข้อมูลไม่หาย พร้อม Smart LINE OA Inquiry: มือถือเปิด LINE (@ttssystem) พร้อมชื่อสินค้า+ลิงก์สั้นอัตโนมัติ ส่วน PC แสดง Pop-up QR Code + ปุ่มคัดลอก',
       'ปรับปรุง UX หน้าร้านด้วยแถบกรองแบรนด์แบบ Accordion, โหลดสินค้า/หมวดหมู่แบบ AJAX, ค้นหาจากชื่อรุ่นและ SKU โดยตรง พร้อมวางแผน Deploy และ Backup/Rollback ZIP ย้อนกลับได้ภายใน 1 นาที'
-    ]
+    ],
+    en: {
+      categoryName: 'WordPress & WooCommerce B2B (10,000+ SKUs)',
+      liveLabel: 'Live Site',
+      title: 'Top Total System — WordPress & WooCommerce B2B',
+      subtitle: 'Corporate Website & 10,000+ SKU B2B Product Catalog (toptotalsystem.co.th)',
+      summary: 'Maintained and upgraded toptotalsystem.co.th, managing 10,000+ WooCommerce SKUs and building a decoupled Custom WordPress Plugin (tts-home-showcase) with B2B Catalog Mode and Smart LINE OA Inquiry across mobile and desktop QR workflows.',
+      galleryCaptions: [
+        '10,000+ SKU B2B catalog with accordion brand filters and AJAX SKU search',
+        'Corporate homepage of toptotalsystem.co.th powered by the Custom PHP Plugin (tts-home-showcase)'
+      ],
+      highlights: [
+        'Managed and audited 10,000+ B2B SKUs in WooCommerce (Hikvision, Dahua, HiLook, ZKTeco, Link, etc.) via bulk CSV ingestion, data cleaning, and structured Perfect Brands taxonomies.',
+        'Developed a decoupled Custom WordPress Plugin (tts-home-showcase) in PHP/JS/CSS using WooCommerce Hooks & Filters, cleanly isolated from the Astra parent theme for safe updates.',
+        'Built a dedicated WordPress Admin Panel enabling non-technical staff to edit announcement tickers with Live Preview, reorder Top-8 featured products, and curate homepage categories without touching code.',
+        'Converted retail checkout into B2B Catalog / Inquiry Mode via non-destructive hooks (preserving database pricing) with Smart LINE OA Inquiry: deep-linking mobile shoppers directly into LINE (@ttssystem) with product metadata, and showing a QR modal + copy button on desktop.',
+        'Enhanced storefront UX with accordion brand filters, AJAX catalog loading, direct model/SKU search, and a 1-minute ZIP backup/rollback deployment workflow.'
+      ]
+    }
   },
   {
     id: 'motion-zeroexter',
@@ -282,6 +440,48 @@ export const PROJECTS = [
       'สร้างสรรค์ผลงาน 3D และ 2D Motion Graphics ครบกระบวนการ ตั้งแต่ปั้นโมเดล จัดแสง ตั้งค่ามุมกล้องใน Cinema 4D ไปจนถึงการทำ Compositing & VFX ใน After Effects',
       'ออกแบบแอนิเมชันให้เคลื่อนไหวสอดประสานกับจังหวะเสียงดนตรี (Audio-Reactive & Beat Matching)',
       'ตัวอย่างวิดีโอที่นำมาแสดงเป็นเพียงส่วนหนึ่งของผลงานทั้งหมดในช่อง YouTube @zeroexterdesing44'
-    ]
+    ],
+    en: {
+      categoryName: '3D / 2D Motion Graphics & YouTube Showcase',
+      liveLabel: 'YouTube Channel',
+      title: 'Zeroexter Desing — 3D / 2D Motion Graphics',
+      subtitle: 'Creative 3D/2D Intros & Kinetic Typography Archive on YouTube (@zeroexterdesing44)',
+      summary: 'A personal creative archive of 3D and 2D motion graphics crafted in Cinema 4D and Adobe After Effects, emphasizing beat-matched choreography, lighting, and kinetic typography (playable inline inside this modal).',
+      galleryCaptions: [
+        'Zeroexter Desing (@zeroexterdesing44) YouTube Channel — 3D/2D Motion Graphics Archive'
+      ],
+      videos: [
+        {
+          id: 'swH3hVRdmJE',
+          title: 'Motion Graphics Showcase #1',
+          url: 'https://www.youtube.com/watch?v=swH3hVRdmJE',
+          embedUrl: 'https://www.youtube-nocookie.com/embed/swH3hVRdmJE?autoplay=1',
+          thumbnail: 'https://img.youtube.com/vi/swH3hVRdmJE/mqdefault.jpg'
+        },
+        {
+          id: 'AL5hE4slh-U',
+          title: 'Motion Graphics Showcase #2',
+          url: 'https://youtu.be/AL5hE4slh-U?si=FhwrGLEe5OvWxHSY',
+          embedUrl: 'https://www.youtube-nocookie.com/embed/AL5hE4slh-U?autoplay=1',
+          thumbnail: 'https://img.youtube.com/vi/AL5hE4slh-U/mqdefault.jpg'
+        }
+      ],
+      highlights: [
+        'End-to-end 3D & 2D motion production pipeline from 3D modeling, lighting, and camera animation in Cinema 4D to compositing & VFX in Adobe After Effects.',
+        'Designed audio-reactive, beat-matched choreography and kinetic typography synced tightly to music cues.',
+        'Embedded reels highlight a curated subset of the full archive published on YouTube @zeroexterdesing44.'
+      ]
+    }
   }
 ];
+
+export function getLocalizedProject(project, lang = 'th') {
+  if (!project) return null;
+  if (lang !== 'en' || !project.en) return project;
+  return {
+    ...project,
+    ...project.en,
+    pingHighlight: project.en.pingHighlight || project.pingHighlight,
+    videos: project.en.videos || project.videos
+  };
+}
