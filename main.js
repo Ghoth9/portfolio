@@ -379,6 +379,9 @@ function renderProjectGallery({ preserveState = false } = {}) {
       statusBadge = `<span class="gallery-live-badge is-video">${escapeHTML(dict.archive.videosBadge(p.videos.length))}</span>`;
     } else if (p.liveUrl) {
       statusBadge = `<span class="gallery-live-badge is-live"><span class="live-dot" aria-hidden="true"></span>${escapeHTML(p.liveLabel || 'Live')}</span>`;
+    } else if (p.statusBadge) {
+      const badgeTone = p.id === 'cru-ai-chatbot' ? ' is-research' : ' is-client';
+      statusBadge = `<span class="gallery-live-badge${badgeTone}">${escapeHTML(p.statusBadge)}</span>`;
     }
 
     const hiddenByFilter = preserveState && activeFilter !== 'all' && p.category !== activeFilter;
@@ -1167,7 +1170,7 @@ function initProjectDialog() {
 
     showSlide(currentIndex, { animateSlide: false });
 
-    // Render Action CTA Buttons (Live Demo / Live Site / GitHub)
+    // Render Action CTA Buttons (Live Demo / Live Site / GitHub / Client Status)
     if (actionsEl) {
       const actionLinks = [];
       if (data.liveUrl) {
@@ -1182,6 +1185,11 @@ function initProjectDialog() {
           <a href="${escapeHTML(data.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary dialog-action-btn">
             GitHub <span class="ext-arrow" aria-hidden="true">↗</span>
           </a>
+        `);
+      }
+      if (actionLinks.length === 0 && data.statusBadge) {
+        actionLinks.push(`
+          <span class="dialog-status-pill">${escapeHTML(data.statusBadge)}</span>
         `);
       }
 
@@ -1580,11 +1588,11 @@ function initProjectDialog() {
 // ==========================================================================
 const PROJECT_SEARCH_KEYWORDS = {
   'tts-ops-hub': 'tts erp 16 modules ops hub gis 505 ping boq rls supabase line bot hr ot payslip ระบบองค์กร ใบเสนอราคา คลังสินค้า สลิปเงินเดือน',
-  'doc-studio': 'document studio inspection serial number sn 60 a4 auto layout pptx docx pdf powerpoint word firebase indexeddb playwright e2e เอกสาร ตรวจรับ จัดหน้า',
-  'cru-ai-chatbot': 'cru ai chatbot rag nosql firestore line oa gemini groq pythainlp semantic cache 23.1 78.4 0.05 chandra แชตบอต พี่จันทร วิชาการ',
+  'doc-studio': 'document studio inspection serial number sn 60 a4 auto layout pptx docx pdf powerpoint word firebase indexeddb playwright e2e client project เอกสาร ตรวจรับ จัดหน้า',
+  'cru-ai-chatbot': 'chandra assist v2 aucc 2027 cru ai chatbot rag nosql firestore gas line oa gemini 2.5 flash groq llama 3.1 md5 cache 23.1 78.4 0.05 3.99 270 88.1 แชตบอต พี่จันทร วิชาการ วิจัย',
   'edpex-kpi-pwa': 'edpex kpi 95 pwa academic qa google apps script sheets oauth rbac pdf excel การศึกษา คณะศึกษาศาสตร์ ตัวชี้วัด',
   'tts-cctv-ping': 'cctv camera ping latency 505 14 police stations gis leaflet telemetry network กล้องวงจรปิด กล้องดับ แผนที่ ดาวเทียม สภ',
-  'foresee-checkin': 'foresee field ops checkin liff line flex message supabase realtime canvas compression งานภาคสนาม ช่าง รายงานผล',
+  'foresee-checkin': 'foresee field ops checkin liff line flex message supabase realtime canvas compression client project งานภาคสนาม ช่าง รายงานผล',
   'tts-wordpress': 'wordpress woocommerce php plugin b2b 10000 sku catalog astra line oa qr toptotalsystem เว็บไซต์ แค็ตตาล็อก สินค้า',
   'motion-zeroexter': 'motion graphics 3d 2d cinema 4d after effects youtube intro kinetic typography video zeroexter วิดีโอ แอนิเมชัน'
 };
@@ -1647,6 +1655,8 @@ function initCommandPalette() {
       } else if (raw.liveUrl) {
         badge = loc.liveLabel || 'Live';
         badgeClass = 'is-live';
+      } else if (loc.statusBadge) {
+        badge = loc.statusBadge;
       } else if (raw.gallery && raw.gallery.length > 1) {
         badge = `${raw.gallery.length} Screens`;
       } else if (raw.id === 'tts-cctv-ping') {
@@ -1735,14 +1745,6 @@ function initCommandPalette() {
 
     const linkCommands = [
       {
-        id: 'link-doc-studio',
-        icon: 'link',
-        ...itemsDict.demoDocStudio,
-        badgeClass: 'is-live',
-        haystack: 'live demo document studio nafco-doc pptx docx pdf a4 เอกสาร เดโม'.toLowerCase(),
-        action: () => openExternalFromCmdk('https://nafco-doc.vercel.app')
-      },
-      {
         id: 'link-edpex',
         icon: 'link',
         ...itemsDict.demoEdpex,
@@ -1751,12 +1753,11 @@ function initCommandPalette() {
         action: () => openExternalFromCmdk('https://edpex-pwa-dashboard.vercel.app')
       },
       {
-        id: 'link-foresee',
+        id: 'link-cru-chatbot',
         icon: 'link',
-        ...itemsDict.demoForesee,
-        badgeClass: 'is-live',
-        haystack: 'live demo foresee checkin field ops liff supabase งานภาคสนาม เดโม'.toLowerCase(),
-        action: () => openExternalFromCmdk('https://foresee-checkin.vercel.app')
+        ...itemsDict.repoCruChatbot,
+        haystack: 'github repo chandra assist v2 aucc 2027 cru chatbot rag firestore nextjs gemini groq แชตบอต วิจัย'.toLowerCase(),
+        action: () => openExternalFromCmdk('https://github.com/Ghoth9/cru-line-chatbot')
       },
       {
         id: 'link-tts-b2b',

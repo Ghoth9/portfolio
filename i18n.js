@@ -10,7 +10,7 @@ export const I18N = {
     meta: {
       title: 'Nonpawit Sensad (Ghoth) — Full-Stack Developer & Systems Architect Portfolio',
       description:
-        'Nonpawit Sensad (Ghoth) — พอร์ตโฟลิโอ Full-Stack Developer & Systems Architect รวม 8 โปรเจกต์ใช้งานจริง: TTS Company Ops Hub (16 โมดูล), Document Studio (A4 Auto-Layout), CRU AI Chatbot (Hybrid RAG), EdPEx (95 KPIs), CCTV Ping 505 จุด (14 สภ.), Foresee Field Ops, WordPress B2B 10,000+ SKUs และ 3D/2D Motion Graphics'
+        'Nonpawit Sensad (Ghoth) — พอร์ตโฟลิโอ Full-Stack Developer & Systems Architect รวม 8 โปรเจกต์ใช้งานจริง: TTS Company Ops Hub (16 โมดูล), Document Studio (A4 Auto-Layout), Chandra Assist v2 (AUCC 2027), EdPEx (95 KPIs), CCTV Ping 505 จุด (14 สภ.), Foresee Field Ops, WordPress B2B 10,000+ SKUs และ 3D/2D Motion Graphics'
     },
     a11y: {
       skipLink: 'ข้ามไปยังเนื้อหาหลัก',
@@ -52,7 +52,7 @@ export const I18N = {
       headline:
         'พัฒนาเว็บแอปพลิเคชัน <span class="headline-accent">ระบบองค์กร &amp; Hybrid AI</span> ที่ใช้งานจริงครบวงจร',
       desc:
-        'นักพัฒนาสาย <strong>Full-Stack, Enterprise Web และ Hybrid RAG AI</strong> ที่ส่งมอบระบบใช้งานจริงครบทั้งองค์กร ตั้งแต่แพลตฟอร์ม ERP 16 โมดูล (<strong>TTS Ops Hub</strong>), ระบบจัดหน้าเอกสาร A4 อัตโนมัติ (<strong>Document Studio</strong>), แชตบอต AI วิชาการ (<strong>CRU Hybrid RAG</strong>), แดชบอร์ด <strong>EdPEx 95 KPIs</strong> ไปจนถึง <strong>WordPress B2B 10,000+ SKUs</strong>',
+        'นักพัฒนาสาย <strong>Full-Stack, Enterprise Web และ Hybrid RAG AI</strong> ที่ส่งมอบระบบใช้งานจริงครบทั้งองค์กร ตั้งแต่แพลตฟอร์ม ERP 16 โมดูล (<strong>TTS Ops Hub</strong>), ระบบจัดหน้าเอกสาร A4 อัตโนมัติ (<strong>Document Studio</strong>), แชตบอต AI วิชาการ (<strong>Chandra Assist v2 • AUCC 2027</strong>), แดชบอร์ด <strong>EdPEx 95 KPIs</strong> ไปจนถึง <strong>WordPress B2B 10,000+ SKUs</strong>',
       statusPill:
         '<strong>พร้อมเริ่มงานเต็มเวลา จันทร์–ศุกร์</strong> • ลาดพร้าว, กรุงเทพฯ (On-site / Hybrid / Remote) • GPAX 3.38',
       ctaPrimary: 'ดูผลงานไฮไลต์ (4 เคสหลัก)',
@@ -83,14 +83,14 @@ export const I18N = {
           ]
         },
         ai: {
-          title: 'Hybrid NoSQL RAG & LINE AI Assistant',
+          title: 'Chandra Assist v2 — Hybrid NoSQL RAG (AUCC 2027)',
           text:
-            'ออกแบบแชตบอตผู้ช่วยวิชาการ "พี่จันทร" (มรภ.จันทรเกษม) ซิงค์ 44 สาขาวิชาและพิกัด GPS สู่ Cloud Firestore เร็วขึ้น 23.1 เท่า ผสาน Semantic Cache 2 ระดับ ลดเรียก LLM 78.4% (ตอบใน 0.05 วินาที) พร้อม Auto-Failover',
+            'ออกแบบแชตบอตผู้ช่วยวิชาการ "พี่จันทร" (งานวิจัย AUCC 2027) แยกส่วนจัดการข้อมูลบน Google Sheets สู่ Cloud Firestore เร็วขึ้น 23.1 เท่า ผสานแคช 2 ระดับแบบ MD5 ลดเรียก LLM 78.4% (ตอบใน 0.05 วินาที) พร้อม Auto-Failover Gemini 2.5 Flash & Groq LLaMA 3.1',
           pills: [
-            'Next.js 15 & LINE API',
+            'Next.js 15 & GAS',
             'Firestore (23.1x Faster)',
-            '78.4% Cache Hit (0.05s)',
-            'Gemini 2.5 + Groq'
+            'MD5 Cache (78.4% / 0.05s)',
+            'AUCC 2027 (3.99/5.00)'
           ]
         },
         auto: {
@@ -150,23 +150,23 @@ export const I18N = {
             { value: 'PPTX/DOCX/PDF', label: 'ส่งออก 1:1 ฝั่ง Client' },
             { value: 'E2E Tested', label: 'Playwright 360px+' }
           ],
-          openLabel: 'ดูรายละเอียด & Live Demo ↗',
-          badge: 'Live Demo'
+          openLabel: 'ดูรายละเอียดโปรเจกต์ ↗',
+          badge: 'Client Project'
         },
         'cru-ai-chatbot': {
-          aria: 'เปิดดูรายละเอียดเคสศึกษา CRU Academic AI Chatbot (Hybrid RAG)',
-          meta: 'Hybrid NoSQL RAG & LINE AI Assistant',
-          title: 'CRU Academic AI Chatbot (Hybrid RAG)',
-          sub: 'แชตบอตผู้ช่วยวิชาการ "พี่จันทร" บน LINE OA ด้วยสถาปัตยกรรม Hybrid NoSQL RAG (มรภ.จันทรเกษม)',
+          aria: 'เปิดดูรายละเอียดเคสศึกษา Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
+          meta: 'AUCC 2027 Research • Hybrid NoSQL RAG',
+          title: 'Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
+          sub: 'แชตบอตผู้ช่วยวิชาการ "พี่จันทร" บน LINE OA ด้วยสถาปัตยกรรม Hybrid NoSQL RAG — งานวิจัย AUCC 2027 (มรภ.จันทรเกษม)',
           desc:
-            'ออกแบบระบบ Hybrid NoSQL RAG ซิงค์คลังความรู้ 44 สาขาวิชาและพิกัดอาคาร GPS จาก Google Sheets สู่ Cloud Firestore เพิ่มความเร็วสืบค้น 23.1 เท่า ผสาน Semantic Cache 2 ระดับ (PyThaiNLP) ลดการเรียก LLM ลง 78.4% ตอบไวใน 0.05 วินาที พร้อม Auto-Failover ระหว่าง Gemini 2.5 Flash & Groq และ P\'Chandra Console',
+            'ออกแบบสถาปัตยกรรม Hybrid NoSQL RAG แยกส่วนจัดการข้อมูลบน Google Sheets ออกจากส่วนสืบค้นความหน่วงต่ำบน Firebase Cloud Firestore (เร็วขึ้น 23.1 เท่า) พร้อมเว็บแดชบอร์ด Next.js 15, แคช 2 ระดับแบบ MD5 ลดเรียก LLM 78.4% (ตอบใน 0.05 วินาที), Auto-Failover Gemini 2.5 Flash & Groq LLaMA 3.1 — ผลประเมินงานวิจัย AUCC 2027 ได้ 3.99/5.00 ผ่านทดสอบจริง 270 กรณี 88.1% และ 0 Key Leaks',
           metrics: [
             { value: '23.1× เร็วขึ้น', label: 'Firestore NoSQL RAG' },
-            { value: '78.4% Cache', label: 'ลดการเรียก LLM' },
-            { value: '0.05 วินาที', label: 'เวลาตอบผ่าน Cache' }
+            { value: '78.4% / 0.05s', label: 'MD5 Cache 2 ระดับ' },
+            { value: '3.99 / 5.00', label: 'ผลประเมิน AUCC 2027' }
           ],
-          openLabel: 'ดูแดชบอร์ด & สถาปัตยกรรม RAG ↗',
-          badge: 'Hybrid RAG'
+          openLabel: 'ดูแดชบอร์ด & GitHub ↗',
+          badge: 'AUCC 2027'
         },
         'tts-wordpress': {
           aria: 'เปิดดูรายละเอียดเคสศึกษา Top Total System WordPress & WooCommerce B2B',
@@ -220,7 +220,7 @@ export const I18N = {
         {
           title: 'Hybrid RAG AI, LINE Ecosystem & Telemetry',
           desc:
-            'ออกแบบสถาปัตยกรรม Hybrid NoSQL RAG (Firestore + Semantic Cache 2 ระดับ + Multi-Model Failover), ระบบ LINE LIFF v2 / Dual LINE OA Bots และระบบมอนิเตอร์ Ping อุปกรณ์เครือข่าย 505 จุดบนแผนที่ดาวเทียม GIS'
+            'ออกแบบสถาปัตยกรรม Hybrid NoSQL RAG (Firestore + แคช 2 ระดับแบบ MD5 + Multi-Model Failover Gemini 2.5 Flash & Groq), ระบบ LINE LIFF v2 / Dual LINE OA Bots และระบบมอนิเตอร์ Ping อุปกรณ์เครือข่าย 505 จุดบนแผนที่ดาวเทียม GIS'
         },
         {
           title: 'Cloud Security, QA Testing & 3D/2D Motion',
@@ -235,7 +235,7 @@ export const I18N = {
       p1:
         'ผมเป็นนักศึกษาชั้นปีที่ 4 สาขาวิทยาการคอมพิวเตอร์และปัญญาประดิษฐ์ มหาวิทยาลัยราชภัฏจันทรเกษม (<strong>GPAX 3.38</strong> • คาดว่าสำเร็จการศึกษา มี.ค. 2570) ปัจจุบันลงทะเบียนเรียนเฉพาะวันเสาร์–อาทิตย์ (เสาร์ออนไลน์ / อาทิตย์ 1 วิชา) จึง<strong>พร้อมเริ่มงานเต็มเวลาวันจันทร์–ศุกร์ได้ทันที</strong> และสื่อสารได้ทั้งไทย (เจ้าของภาษา), อังกฤษ (ระดับกลาง) และญี่ปุ่น (พื้นฐาน)',
       p2:
-        'เริ่มต้นจากงานออกแบบ <strong>3D/2D Motion Graphics</strong> ในช่อง <strong>Zeroexter Desing (@zeroexterdesing44)</strong> ควบคู่กับ Python Automation ก่อนก้าวสู่สาย Production ในตำแหน่ง <strong>Web Developer Intern &amp; Contract Support</strong> ที่ บจก. ท้อป โทเทิล ซิสเทม (ก.ค. 2569 – ปัจจุบัน: ฝึกงาน ก.ค.–ต.ค. 2569 และได้รับสัญญาดูแลระบบต่อเนื่องรายเดือน) พร้อมส่งมอบทั้ง <strong>TTS Company Ops Hub v2.0 PRO</strong> (16 โมดูล + มอนิเตอร์กล้อง 505 จุดใน 14 สภ.), <strong>Top Total System B2B</strong> (10,000+ SKUs), <strong>Inspection Document Studio</strong>, <strong>CRU Academic AI Chatbot (Hybrid RAG)</strong>, <strong>EdPEx 95 KPIs PWA</strong> และ <strong>Foresee Field Ops v2.0</strong>',
+        'เริ่มต้นจากงานออกแบบ <strong>3D/2D Motion Graphics</strong> ในช่อง <strong>Zeroexter Desing (@zeroexterdesing44)</strong> ควบคู่กับ Python Automation ก่อนก้าวสู่สาย Production ในตำแหน่ง <strong>Web Developer Intern &amp; Contract Support</strong> ที่ บจก. ท้อป โทเทิล ซิสเทม (ก.ค. 2569 – ปัจจุบัน: ฝึกงาน ก.ค.–ต.ค. 2569 และได้รับสัญญาดูแลระบบต่อเนื่องรายเดือน) พร้อมส่งมอบทั้ง <strong>TTS Company Ops Hub v2.0 PRO</strong> (16 โมดูล + มอนิเตอร์กล้อง 505 จุดใน 14 สภ.), <strong>Top Total System B2B</strong> (10,000+ SKUs), <strong>Inspection Document Studio</strong>, <strong>Chandra Assist v2 (AUCC 2027)</strong>, <strong>EdPEx 95 KPIs PWA</strong> และ <strong>Foresee Field Ops v2.0</strong>',
       btnGithub: 'ดูซอร์สโค้ดบน GitHub',
       btnLinkedin: 'LinkedIn Profile',
       btnYoutube: 'YouTube Motion Showcase',
@@ -251,9 +251,9 @@ export const I18N = {
             'สร้าง Auto-Layout Engine จัดหน้า A4 60 SN/หน้า ส่งออก PPTX/DOCX/Vector PDF และระบบ PWA ติดตามตัวชี้วัด EdPEx หมวด 7 รวม 95 KPIs พร้อมสิทธิ์ RBAC 3 ระดับ'
         },
         {
-          title: 'CRU Academic AI Chatbot (Hybrid NoSQL RAG)',
+          title: 'Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
           desc:
-            'แชตบอต "พี่จันทร" ซิงค์ 44 สาขาวิชาสู่ Firestore เร็วขึ้น 23.1 เท่า, Semantic Cache ลดเรียก LLM 78.4% (ตอบใน 0.05 วินาที) พร้อม Auto-Failover Gemini 2.5 + Groq'
+            'แชตบอต "พี่จันทร" งานวิจัย AUCC 2027: Hybrid NoSQL RAG เร็วขึ้น 23.1 เท่า, แคช 2 ระดับแบบ MD5 ลดเรียก LLM 78.4% (0.05 วิ), ประเมิน 3.99/5.00 และผ่านทดสอบ 270 กรณี 88.1% (0 Key Leaks)'
         },
         {
           title: 'Top Total System B2B & Foresee Field Ops v2.0',
@@ -351,9 +351,8 @@ export const I18N = {
         copyPhone: { label: 'คัดลอกเบอร์โทรศัพท์', sub: CONTACT_PHONE_DISPLAY, badge: 'Copy' },
         copyLine: { label: 'คัดลอก LINE ID', sub: CONTACT_LINE_ID, badge: 'Copy' },
         openMailto: { label: 'ส่งอีเมลทันที (mailto:)', sub: CONTACT_EMAIL, badge: 'Mail' },
-        demoDocStudio: { label: 'Inspection Document Studio', sub: 'nafco-doc.vercel.app', badge: 'Live ↗' },
         demoEdpex: { label: 'EdPEx 95 KPIs Portal', sub: 'edpex-pwa-dashboard.vercel.app', badge: 'Live ↗' },
-        demoForesee: { label: 'Foresee Field Ops Demo', sub: 'foresee-checkin.vercel.app', badge: 'Live ↗' },
+        repoCruChatbot: { label: 'Chandra Assist v2 (AUCC 2027) Repo', sub: 'github.com/Ghoth9/cru-line-chatbot', badge: 'GitHub ↗' },
         demoTtsB2b: { label: 'Top Total System B2B Site', sub: 'toptotalsystem.co.th', badge: 'Live ↗' },
         profileGithub: { label: 'GitHub Profile (Ghoth9)', sub: 'github.com/Ghoth9', badge: 'Profile ↗' },
         profileLinkedin: { label: 'LinkedIn Profile', sub: 'in/nonpawit-sensad', badge: 'Profile ↗' },
@@ -371,7 +370,7 @@ export const I18N = {
     meta: {
       title: 'Nonpawit Sensad (Ghoth) — Full-Stack Developer & Systems Architect',
       description:
-        'Nonpawit Sensad (Ghoth) — Full-Stack Developer & Systems Architect portfolio featuring 8 production projects: TTS Company Ops Hub (16 modules), A4 Document Studio, CRU Hybrid RAG AI Chatbot, EdPEx 95 KPIs PWA, 505-node CCTV GIS Ping, Foresee Field Ops, WordPress B2B 10,000+ SKUs, and 3D/2D Motion Graphics.'
+        'Nonpawit Sensad (Ghoth) — Full-Stack Developer & Systems Architect portfolio featuring 8 production projects: TTS Company Ops Hub (16 modules), A4 Document Studio, Chandra Assist v2 (AUCC 2027), EdPEx 95 KPIs PWA, 505-node CCTV GIS Ping, Foresee Field Ops, WordPress B2B 10,000+ SKUs, and 3D/2D Motion Graphics.'
     },
     a11y: {
       skipLink: 'Skip to main content',
@@ -413,7 +412,7 @@ export const I18N = {
       headline:
         'Building Production <span class="headline-accent">Enterprise Web &amp; Hybrid AI</span> Systems End-to-End',
       desc:
-        '<strong>Full-Stack, Enterprise Web &amp; Hybrid RAG AI</strong> engineer delivering end-to-end production platforms — from a 16-module ERP suite (<strong>TTS Ops Hub</strong>), centimeter-accurate A4 layout engine (<strong>Document Studio</strong>), and academic AI assistant (<strong>CRU Hybrid RAG</strong>) to an <strong>EdPEx 95-KPI</strong> PWA and <strong>WordPress B2B 10,000+ SKUs</strong> catalog.',
+        '<strong>Full-Stack, Enterprise Web &amp; Hybrid RAG AI</strong> engineer delivering end-to-end production platforms — from a 16-module ERP suite (<strong>TTS Ops Hub</strong>), centimeter-accurate A4 layout engine (<strong>Document Studio</strong>), and academic AI research assistant (<strong>Chandra Assist v2 • AUCC 2027</strong>) to an <strong>EdPEx 95-KPI</strong> PWA and <strong>WordPress B2B 10,000+ SKUs</strong> catalog.',
       statusPill:
         '<strong>Available Full-Time Mon–Fri</strong> • Lat Phrao, Bangkok (On-site / Hybrid / Remote) • GPAX 3.38',
       ctaPrimary: 'Explore Flagship Work (4 Cases)',
@@ -444,14 +443,14 @@ export const I18N = {
           ]
         },
         ai: {
-          title: 'Hybrid NoSQL RAG & LINE AI Assistant',
+          title: 'Chandra Assist v2 — Hybrid NoSQL RAG (AUCC 2027)',
           text:
-            'Engineered "P\'Chandra" academic AI chatbot (Chandrakasem Rajabhat University), syncing 44 majors & GPS campus coordinates into Cloud Firestore (23.1× faster lookup) with a 2-tier Semantic Cache cutting LLM calls by 78.4% (0.05s reply) and auto-failover.',
+            'Engineered "P\'Chandra" academic AI chatbot (AUCC 2027 research paper), decoupling Google Sheets curation into low-latency Cloud Firestore retrieval (23.1× faster) with 2-tier MD5 caching (78.4% fewer LLM calls, 0.05s hit) and Gemini 2.5 Flash + Groq LLaMA 3.1 auto-failover.',
           pills: [
-            'Next.js 15 & LINE API',
+            'Next.js 15 & GAS',
             'Firestore (23.1x Faster)',
-            '78.4% Cache Hit (0.05s)',
-            'Gemini 2.5 + Groq'
+            'MD5 Cache (78.4% / 0.05s)',
+            'AUCC 2027 (3.99/5.00)'
           ]
         },
         auto: {
@@ -511,23 +510,23 @@ export const I18N = {
             { value: 'PPTX/DOCX/PDF', label: '1:1 Client Export' },
             { value: 'E2E Tested', label: 'Playwright Suite' }
           ],
-          openLabel: 'View Details & Live Demo ↗',
-          badge: 'Live Demo'
+          openLabel: 'View Case Study ↗',
+          badge: 'Client Project'
         },
         'cru-ai-chatbot': {
-          aria: 'Open case study details for CRU Academic AI Chatbot (Hybrid RAG)',
-          meta: 'Hybrid NoSQL RAG & LINE AI Assistant',
-          title: 'CRU Academic AI Chatbot (Hybrid RAG)',
-          sub: 'Academic AI Assistant "P\'Chandra" on LINE OA powered by Hybrid NoSQL RAG (CRU)',
+          aria: 'Open case study details for Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
+          meta: 'AUCC 2027 Research • Hybrid NoSQL RAG',
+          title: 'Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
+          sub: '24/7 Academic AI LINE Assistant built with Hybrid NoSQL RAG Architecture — AUCC 2027 Research Paper (CRU)',
           desc:
-            'Designed a Hybrid NoSQL RAG pipeline syncing 44 academic majors and GPS campus coordinates from Google Sheets to Cloud Firestore (23.1× faster retrieval), paired with a 2-tier Semantic Cache (PyThaiNLP) reducing LLM API calls by 78.4% (0.05s reply), Gemini 2.5 + Groq auto-failover, and P\'Chandra Admin Console.',
+            'Engineered a Hybrid NoSQL RAG architecture decoupling Google Sheets curation from low-latency Firebase Cloud Firestore retrieval (23.1× faster), with a Next.js 15 real-time console, 2-tier MD5 caching cutting LLM calls by 78.4% (0.05s hit), and Gemini 2.5 Flash / Groq LLaMA 3.1 auto-failover — AUCC 2027 research score 3.99/5.00, 88.1% pass across 270 tests, and 0 Key Leaks.',
           metrics: [
             { value: '23.1× Faster', label: 'Firestore RAG' },
-            { value: '78.4% Cache', label: 'Fewer LLM Calls' },
-            { value: '0.05s Reply', label: '2-Tier Semantic' }
+            { value: '78.4% / 0.05s', label: '2-Tier MD5 Cache' },
+            { value: '3.99 / 5.00', label: 'AUCC 2027 Score' }
           ],
-          openLabel: 'View Console & RAG Architecture ↗',
-          badge: 'Hybrid RAG'
+          openLabel: 'View Dashboard & GitHub ↗',
+          badge: 'AUCC 2027'
         },
         'tts-wordpress': {
           aria: 'Open case study details for Top Total System WordPress & WooCommerce B2B',
@@ -581,7 +580,7 @@ export const I18N = {
         {
           title: 'Hybrid RAG AI, LINE Ecosystem & Telemetry',
           desc:
-            'Architect Hybrid NoSQL RAG pipelines (Firestore + 2-tier Semantic Cache + multi-model auto-failover), LINE LIFF v2 / Dual LINE OA bots, and real-time 505-node network Ping telemetry overlaid on Leaflet GIS satellite maps.'
+            'Architect Hybrid NoSQL RAG pipelines (Firestore + 2-tier MD5 Cache + Gemini 2.5 Flash & Groq auto-failover), LINE LIFF v2 / Dual LINE OA bots, and real-time 505-node network Ping telemetry overlaid on Leaflet GIS satellite maps.'
         },
         {
           title: 'Cloud Security, QA Testing & 3D/2D Motion',
@@ -596,7 +595,7 @@ export const I18N = {
       p1:
         'I am a 4th-year Computer Science &amp; AI student at Chandrakasem Rajabhat University (<strong>GPAX 3.38</strong> • Expected Graduation: Mar 2027). With weekend-only classes (Sat online, Sun 1 class), I am <strong>available full-time Mon–Fri immediately</strong>, and communicate in Thai (Native), English (Intermediate), and Japanese (Basic).',
       p2:
-        'Starting from <strong>3D/2D Motion Graphics</strong> on <strong>Zeroexter Desing (@zeroexterdesing44)</strong> alongside Python automation, I transitioned into full-stack production engineering as a <strong>Web Developer Intern &amp; Contract Support</strong> at Top Total System Co., Ltd. (Jul 2026 – Present: Jul–Oct 2026 internship followed by a retained monthly maintenance contract). Delivered systems include <strong>TTS Company Ops Hub v2.0 PRO</strong> (16 modules + 505-node GIS Ping across 14 stations), <strong>Top Total System B2B</strong> (10,000+ SKUs), <strong>Inspection Document Studio</strong>, <strong>CRU Academic AI Chatbot (Hybrid RAG)</strong>, <strong>EdPEx 95 KPIs PWA</strong>, and <strong>Foresee Field Ops v2.0</strong>.',
+        'Starting from <strong>3D/2D Motion Graphics</strong> on <strong>Zeroexter Desing (@zeroexterdesing44)</strong> alongside Python automation, I transitioned into full-stack production engineering as a <strong>Web Developer Intern &amp; Contract Support</strong> at Top Total System Co., Ltd. (Jul 2026 – Present: Jul–Oct 2026 internship followed by a retained monthly maintenance contract). Delivered systems include <strong>TTS Company Ops Hub v2.0 PRO</strong> (16 modules + 505-node GIS Ping across 14 stations), <strong>Top Total System B2B</strong> (10,000+ SKUs), <strong>Inspection Document Studio</strong>, <strong>Chandra Assist v2 (AUCC 2027)</strong>, <strong>EdPEx 95 KPIs PWA</strong>, and <strong>Foresee Field Ops v2.0</strong>.',
       btnGithub: 'View Source on GitHub',
       btnLinkedin: 'LinkedIn Profile',
       btnYoutube: 'YouTube Motion Showcase',
@@ -612,9 +611,9 @@ export const I18N = {
             'Built a centimeter-accurate A4 Auto-Layout Engine (60 SN/page → PPTX/DOCX/Vector PDF) and a 95-KPI EdPEx Category 7 QA dashboard PWA with 3-tier Google OAuth RBAC.'
         },
         {
-          title: 'CRU Academic AI Chatbot (Hybrid NoSQL RAG)',
+          title: 'Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
           desc:
-            'Built "P\'Chandra" syncing 44 majors into Firestore (23.1× faster lookup), 2-tier Semantic Cache reducing LLM calls by 78.4% (0.05s reply), and Gemini 2.5 + Groq auto-failover.'
+            'AUCC 2027 research paper: Hybrid NoSQL RAG (23.1× faster Firestore lookup), 2-tier MD5 cache cutting LLM calls 78.4% (0.05s hit), 3.99/5.00 expert score, and 88.1% pass across 270 tests (0 key leaks).'
         },
         {
           title: 'Top Total System B2B & Foresee Field Ops v2.0',
@@ -712,9 +711,8 @@ export const I18N = {
         copyPhone: { label: 'Copy Phone Number', sub: CONTACT_PHONE_DISPLAY, badge: 'Copy' },
         copyLine: { label: 'Copy LINE ID', sub: CONTACT_LINE_ID, badge: 'Copy' },
         openMailto: { label: 'Compose Email (mailto:)', sub: CONTACT_EMAIL, badge: 'Mail' },
-        demoDocStudio: { label: 'Inspection Document Studio', sub: 'nafco-doc.vercel.app', badge: 'Live ↗' },
         demoEdpex: { label: 'EdPEx 95 KPIs Portal', sub: 'edpex-pwa-dashboard.vercel.app', badge: 'Live ↗' },
-        demoForesee: { label: 'Foresee Field Ops Demo', sub: 'foresee-checkin.vercel.app', badge: 'Live ↗' },
+        repoCruChatbot: { label: 'Chandra Assist v2 (AUCC 2027) Repo', sub: 'github.com/Ghoth9/cru-line-chatbot', badge: 'GitHub ↗' },
         demoTtsB2b: { label: 'Top Total System B2B Site', sub: 'toptotalsystem.co.th', badge: 'Live ↗' },
         profileGithub: { label: 'GitHub Profile (Ghoth9)', sub: 'github.com/Ghoth9', badge: 'Profile ↗' },
         profileLinkedin: { label: 'LinkedIn Profile', sub: 'in/nonpawit-sensad', badge: 'Profile ↗' },

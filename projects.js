@@ -107,8 +107,7 @@ export const PROJECTS = [
     category: 'web',
     categoryName: 'A4 Auto-Layout Engine & Client-Side Export',
     year: '2026',
-    liveUrl: 'https://nafco-doc.vercel.app',
-    liveLabel: 'Live Demo',
+    statusBadge: 'Client Project',
     image: './images/projects/doc-studio-60sn.webp',
     gallery: [
       './images/projects/doc-studio-60sn.webp',
@@ -133,7 +132,7 @@ export const PROJECTS = [
     ],
     en: {
       categoryName: 'A4 Auto-Layout Engine & Client-Side Export',
-      liveLabel: 'Live Demo',
+      statusBadge: 'Client Project',
       title: 'Inspection & Serial Number Document Studio',
       subtitle: 'Centimeter-Accurate A4 Inspection & Serial Number Auto-Layout Engine (1:1 Export)',
       summary: 'Built a centimeter-accurate A4 Auto-Layout Engine packing up to 60 Serial Numbers per page alongside non-overlapping site photos, exporting 1:1 PowerPoint (.pptx), Word (.docx), and Vector PDF purely client-side with a Guest-First IndexedDB + zero-cost Firebase Spark cloud sync architecture.',
@@ -155,8 +154,10 @@ export const PROJECTS = [
     id: 'cru-ai-chatbot',
     featured: true,
     category: 'automation',
-    categoryName: 'Hybrid NoSQL RAG & LINE AI Assistant',
+    categoryName: 'AUCC 2027 Research • Hybrid NoSQL RAG',
     year: '2026',
+    statusBadge: 'AUCC 2027',
+    repoUrl: 'https://github.com/Ghoth9/cru-line-chatbot',
     image: './images/projects/cru-chatbot-console.webp',
     gallery: [
       './images/projects/cru-chatbot-console.webp',
@@ -164,35 +165,38 @@ export const PROJECTS = [
       './images/projects/cru-chatbot-overview.webp'
     ],
     galleryCaptions: [
-      "P'Chandra Console — แดชบอร์ดติดตามสถิติคำถามและประสิทธิภาพ RAG แบบเรียลไทม์",
-      'ระบบจัดการคลังความรู้ RAG ครอบคลุม 44 สาขาวิชาและพิกัดอาคาร GPS',
-      'สถาปัตยกรรมผู้ช่วยวิชาการ "พี่จันทร" บน LINE OA พร้อม 2-Tier Semantic Cache'
+      "P'Chandra Console — เว็บแดชบอร์ดควบคุมเรียลไทม์ด้วย Next.js 15 ติดตามสถิติคำถามและประสิทธิภาพ RAG",
+      'ระบบจัดการคลังความรู้ RAG บน Google Sheets ซิงค์สู่ Cloud Firestore พร้อมพิกัดอาคาร GPS',
+      'สถาปัตยกรรมผู้ช่วยวิชาการ "พี่จันทร" (Chandra Assist v2) บน LINE OA — งานวิจัย AUCC 2027'
     ],
-    title: 'CRU Academic AI Chatbot (Hybrid RAG)',
-    subtitle: 'แชตบอตผู้ช่วยวิชาการ "พี่จันทร" บน LINE OA ด้วยสถาปัตยกรรม Hybrid NoSQL RAG (มรภ.จันทรเกษม)',
-    summary: 'ออกแบบสถาปัตยกรรม Hybrid NoSQL RAG ซิงค์ฐานข้อมูลคลังความรู้ 44 สาขาวิชาและพิกัดสถานที่จาก Google Sheets สู่ Cloud Firestore (ค้นหาเร็วขึ้น 23.1 เท่า) พร้อม Semantic Cache 2 ระดับ ลดการเรียก LLM ลง 78.4% (ตอบใน 0.05 วินาที) และ Auto-Failover รองรับ 24 ชม.',
-    tags: ['Next.js 15 & LINE API', 'Firestore & PyThaiNLP', 'Gemini 2.5 & Groq Failover', '2-Tier Semantic Cache (0.05s)'],
+    title: 'Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
+    subtitle: 'แชตบอตผู้ช่วยวิชาการ "พี่จันทร" บน LINE OA ด้วยสถาปัตยกรรม Hybrid NoSQL RAG — งานวิจัย AUCC 2027 (มรภ.จันทรเกษม)',
+    summary: 'ออกแบบสถาปัตยกรรม Hybrid NoSQL RAG แยกส่วนจัดการข้อมูลบน Google Sheets ออกจากส่วนสืบค้นความหน่วงต่ำบน Firebase Cloud Firestore (เร็วขึ้น 23.1 เท่า) พร้อมเว็บแดชบอร์ด Next.js 15, แคช 2 ระดับแบบ MD5 ลดการเรียก LLM ลง 78.4% (0.05 วินาที), Auto-Failover Gemini 2.5 Flash & Groq LLaMA 3.1 — งานวิจัย AUCC 2027 (3.99/5.00, ผ่าน 270 กรณี 88.1%, 0 Key Leaks)',
+    tags: ['Next.js 15', 'GAS', 'Cloud Firestore', 'Gemini 2.5 Flash', 'Groq LLaMA 3.1', 'LINE Messaging API'],
     highlights: [
-      'ออกแบบสถาปัตยกรรม Hybrid NoSQL RAG ซิงค์ฐานข้อมูล Google Sheets สู่ Cloud Firestore เพิ่มความเร็วการสืบค้นขึ้น 23.1 เท่า ครอบคลุม 44 สาขาวิชาและพิกัดอาคาร GPS',
-      'Semantic Cache 2 ระดับร่วมกับ PyThaiNLP ลดการเรียก LLM API ลง 78.4% และตอบคำถามยอดนิยมได้ภายใน 0.05 วินาที',
-      'ระบบ Multi-Model Auto-Failover สลับระหว่าง Gemini 2.5 Flash และ Groq (LLaMA 3.1) อัตโนมัติ รองรับบริการนักศึกษาตลอด 24 ชม.',
-      "พัฒนา P'Chandra Console (Admin & RAG Dashboard) สำหรับจัดการคลังความรู้ พิกัดสถานที่ บรอดแคสต์ประกาศ Human-in-the-Loop และประเมิน UAT 100 ข้อด้วย Automated LLM Judge"
+      'ออกแบบสถาปัตยกรรม Hybrid NoSQL RAG แยกส่วนจัดการข้อมูลบน Google Sheets (GAS) ออกจากส่วนสืบค้นความหน่วงต่ำบน Firebase Cloud Firestore (เร็วขึ้น 23.1 เท่า) พร้อมเว็บแดชบอร์ดควบคุมเรียลไทม์ด้วย Next.js 15',
+      'ใช้แคช 2 ระดับแบบ MD5 ลดการเรียกใช้ LLM ลง 78.4% และตอบกลับภายใน 0.05 วินาทีเมื่อ Cache Hit',
+      'รองรับ Multi-Model Auto-Failover อัตโนมัติระหว่าง Gemini 2.5 Flash (Vision) และ Groq LLaMA 3.1 8B เพื่อให้บริการนักศึกษาต่อเนื่องตลอด 24 ชม.',
+      'ผลประเมินงานวิจัย AUCC 2027 (The 15th Asia Undergraduate Conference on Computing) โดยผู้เชี่ยวชาญ 3 ท่าน (100 คำถามมาตรฐาน): คะแนนรวม 3.99 / 5.00 (ความครบถ้วน 3.96, ความถูกต้อง 3.92, ความเป็นธรรมชาติ 4.08)',
+      'ทดสอบระบบจริง 270 กรณี ผ่าน 88.1% (50 หัวข้อ × 3 สำนวน 86.0%, กรณีรบกวน 120 กรณี 90.8%) และตรวจความปลอดภัยไม่พบการรั่วไหล (0 Key Leaks)'
     ],
     en: {
-      categoryName: 'Hybrid NoSQL RAG & LINE AI Assistant',
-      title: 'CRU Academic AI Chatbot (Hybrid RAG)',
-      subtitle: 'Academic AI Assistant "P\'Chandra" on LINE OA powered by Hybrid NoSQL RAG (CRU)',
-      summary: 'Engineered a Hybrid NoSQL RAG pipeline syncing 44 academic majors and campus GPS coordinates from Google Sheets to Cloud Firestore (23.1× faster lookup), combined with a 2-tier Semantic Cache reducing LLM calls by 78.4% (0.05s response) and 24/7 multi-model auto-failover.',
+      categoryName: 'AUCC 2027 Research • Hybrid NoSQL RAG',
+      statusBadge: 'AUCC 2027',
+      title: 'Chandra Assist v2 — Hybrid RAG AI Chatbot (AUCC 2027)',
+      subtitle: '24/7 Academic AI LINE Assistant built with Hybrid NoSQL RAG Architecture — AUCC 2027 Research Paper (CRU)',
+      summary: 'Engineered a Hybrid NoSQL RAG architecture decoupling Google Sheets curation from low-latency Firebase Cloud Firestore retrieval (23.1× faster), paired with a Next.js 15 real-time console, 2-tier MD5 caching reducing LLM calls by 78.4% (0.05s hit), and Gemini 2.5 Flash / Groq LLaMA 3.1 auto-failover — AUCC 2027 research paper (3.99/5.00 expert score, 88.1% pass across 270 tests, 0 key leaks).',
       galleryCaptions: [
-        "P'Chandra Console — Real-time query analytics and RAG latency dashboard",
-        'RAG Knowledge Base manager covering 44 academic majors and campus GPS pins',
-        'Architecture of "P\'Chandra" LINE OA academic assistant with 2-Tier Semantic Cache'
+        "P'Chandra Console — Next.js 15 real-time dashboard tracking query analytics and RAG latency",
+        'RAG Knowledge Base synced from Google Sheets to Cloud Firestore with campus GPS pins',
+        'Architecture of Chandra Assist v2 ("P\'Chandra") LINE OA academic assistant — AUCC 2027 Research'
       ],
       highlights: [
-        'Designed a Hybrid NoSQL RAG pipeline syncing Google Sheets knowledge bases into Cloud Firestore — achieving 23.1× faster retrieval across 44 majors and campus GPS buildings.',
-        '2-tier Semantic Cache powered by PyThaiNLP cuts outbound LLM API calls by 78.4% and answers frequent student queries in 0.05 seconds.',
-        'Multi-model auto-failover switches seamlessly between Gemini 2.5 Flash and Groq (LLaMA 3.1) to guarantee 24/7 student support resilience.',
-        "Built P'Chandra Console (Admin & RAG Dashboard) for knowledge-base curation, GPS pin management, human-in-the-loop broadcasts, and 100-question UAT evaluation via Automated LLM Judge."
+        'Designed a Hybrid NoSQL RAG architecture decoupling Google Sheets (GAS) data curation from low-latency Firebase Cloud Firestore retrieval (23.1× faster), with a Next.js 15 real-time control dashboard.',
+        'Implemented a 2-tier MD5 caching layer cutting outbound LLM API calls by 78.4% and answering cache-hit queries in 0.05 seconds.',
+        'Engineered automatic multi-model failover between Gemini 2.5 Flash (Vision) and Groq LLaMA 3.1 8B for resilient 24/7 academic assistance.',
+        'AUCC 2027 (The 15th Asia Undergraduate Conference on Computing) evaluation by 3 experts across 100 standard queries: 3.99 / 5.00 overall (Completeness 3.96, Accuracy 3.92, Naturalness 4.08).',
+        'Validated across 270 live system test cases with an 88.1% pass rate (50 topics × 3 phrasings: 86.0%; 120 noisy/edge cases: 90.8%) and 0 Key Leaks security verification.'
       ]
     }
   },
@@ -314,9 +318,7 @@ export const PROJECTS = [
     category: 'web',
     categoryName: 'Field Operations & Real-Time Sync',
     year: '2026',
-    liveUrl: 'https://foresee-checkin.vercel.app',
-    liveLabel: 'Live Demo',
-    repoUrl: 'https://github.com/Ghoth9/foresee-checkin',
+    statusBadge: 'Client Project',
     image: './images/projects/foresee.webp',
     gallery: [
       './images/projects/foresee.webp'
@@ -337,7 +339,7 @@ export const PROJECTS = [
     ],
     en: {
       categoryName: 'Field Operations & Real-Time Sync',
-      liveLabel: 'Live Demo',
+      statusBadge: 'Client Project',
       title: 'Foresee Field Operations & Task Management v2.0',
       subtitle: 'Real-Time Field Technician Reporting & Dispatch Platform (Foresee Technology)',
       summary: 'A mobile-first field maintenance reporting platform running inside LINE LIFF v2 — dispatching dynamic Flex Message summary cards to team chats while syncing live job updates to executive dashboards over Supabase Realtime.',

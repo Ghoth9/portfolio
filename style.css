@@ -994,9 +994,16 @@ a {
   color: #6EE7B7;
 }
 
-.gallery-live-badge.is-video {
+.gallery-live-badge.is-video,
+.media-status-badge.is-research,
+.gallery-live-badge.is-research {
   border-color: rgba(232, 93, 42, 0.45);
   color: #FDBA74;
+}
+
+.gallery-live-badge.is-client {
+  border-color: rgba(148, 160, 184, 0.35);
+  color: var(--text-body);
 }
 
 .live-dot {
@@ -1801,6 +1808,21 @@ dialog.project-dialog::backdrop {
 .dialog-action-btn {
   padding: 8px 16px;
   font-size: 0.86rem;
+  white-space: nowrap;
+}
+
+.dialog-status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line-strong);
+  color: var(--text-body);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
   white-space: nowrap;
 }
 
